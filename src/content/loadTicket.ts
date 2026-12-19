@@ -6,12 +6,12 @@ const subjectFiles = import.meta.glob<{ default: { subjects: Subject[] } }>(
 );
 
 const jsonFiles = import.meta.glob<{ default: unknown }>(
-  '../../content/**/*.json',
+  '../../content/**/**/*.json',
   { eager: true },
 );
 
 const markdownFiles = import.meta.glob<{ default: string }>(
-  '../../content/**/*.md',
+  '../../content/**/**/*.md',
   { eager: true, query: '?raw' },
 );
 
@@ -48,4 +48,14 @@ export function getTicket(subjectId: string, ticketId: string): TicketContent | 
     questions: questionsData?.questions ?? [],
     resources: resourcesData?.resources ?? [],
   };
+}
+
+export function getSubjectQuestions(subjectId: string): Question[] {
+  return getTickets(subjectId).flatMap((ticket) => {
+    const content = getTicket(subjectId, ticket.id);
+    return (content?.questions ?? []).map((question) => ({
+      ...question,
+      id: `${ticket.id}-${question.id}`,
+    }));
+  });
 }

@@ -12,7 +12,7 @@ export function getTheorySections(content: string) {
 }
 
 export function getTheorySectionId(title: string) {
-  return `theory-${title.toLowerCase().trim().replace(/[^\\p{L}\\p{N}]+/gu, '-')}`;
+  return `theory-${title.toLowerCase().trim().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '')}`;
 }
 
 export function TheoryRenderer({ content }: { content: string }) {
