@@ -1,0 +1,20 @@
+{
+  "resources": [
+    {
+      "id": "physics-angular-momentum-rigid-mipt",
+      "title": "Консультация к устному экзамену. Механика. Часть 4: Вращение твёрдых тел",
+      "author": "Павел Владимирович Попов, МФТИ",
+      "type": "video",
+      "url": "[https://www.youtube.com/watch?v=rPcOneLGTVk](https://www.youtube.com/watch?v=rPcOneLGTVk)",
+      "description": "Русскоязычная консультация по механике. Рассматриваются вращение твёрдого тела вокруг неподвижной оси, момент инерции, связь момента импульса с угловой скоростью и тензор инерции."
+    },
+    {
+      "id": "physics-angular-momentum-rigid-lektorium",
+      "title": "Вращение вокруг оси. Момент инерции",
+      "author": "Евгений Бутиков, СПбГУ",
+      "type": "video",
+      "url": "[https://www.lektorium.tv/medialibrary/lectures/kinematika-absolyutno-tverdogo-tela](https://www.lektorium.tv/medialibrary/lectures/kinematika-absolyutno-tverdogo-tela)",
+      "description": "Русскоязычная лекция о вращении твёрдого тела вокруг неподвижной оси. Выводится основное уравнение динамики вращения и рассматриваются момент инерции и проекция уравнения моментов на ось."
+    }
+  ]
+}

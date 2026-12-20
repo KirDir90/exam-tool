@@ -1,0 +1,20 @@
+{
+  "resources": [
+    {
+      "id": "physics-rotational-work-lektorium",
+      "title": "Основы динамики абсолютно твёрдого тела. Продолжение",
+      "author": "Евгений Бутиков, СПбГУ",
+      "type": "video",
+      "url": "[https://www.lektorium.tv/lecture/13108](https://www.lektorium.tv/lecture/13108)",
+      "description": "Русскоязычная лекция о динамике вращения твёрдого тела вокруг фиксированной оси. Рассматриваются моменты внешних сил, динамика вращения и энергетические соотношения, применяемые при вычислении работы сил."
+    },
+    {
+      "id": "physics-rotational-work-mephi",
+      "title": "Работа внешних сил при вращении твёрдого тела",
+      "author": "НИЯУ МИФИ",
+      "type": "article",
+      "url": "[https://online.mephi.ru/courses/physics/osnovi_mehaniki/data/lecture/7/p2.html](https://online.mephi.ru/courses/physics/osnovi_mehaniki/data/lecture/7/p2.html)",
+      "description": "Русскоязычный учебный материал НИЯУ МИФИ с выводом элементарной работы внешних сил при вращении твёрдого тела вокруг неподвижной оси. Непосредственно раскрывает связь работы с тангенциальными силами и угловым перемещением."
+    }
+  ]
+}

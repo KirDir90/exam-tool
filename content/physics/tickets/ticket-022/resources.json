@@ -1,3 +1,12 @@
 {
-  "resources": []
+  "resources": [
+    {
+      "id": "russian-video-022",
+      "title": "Общая физика | Лекция 4: Динамика. Трение. Реактивное движение",
+      "author": "",
+      "type": "video",
+      "url": "[https://www.youtube.com/watch?v=mWrmjUGRI-w](https://www.youtube.com/watch?v=mWrmjUGRI-w)",
+      "description": "Русскоязычная лекция по динамике переменной массы: рассматриваются реактивное движение, реактивная сила, уравнение Мещерского и формула Циолковского."
+    }
+  ]
 }
