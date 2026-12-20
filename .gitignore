@@ -3,7 +3,7 @@ dist/
 .env
 .env.*
 !.env.example
-Informatics/
+InformaticsIgnore/
 MathematicalAnalysis/
-Physics/
+PhysicsIgnore/
 AnalyticGeometry/
