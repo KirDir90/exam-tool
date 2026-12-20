@@ -9,6 +9,7 @@ export interface TicketMeta {
   id: string;
   title: string;
   order: number;
+  important?: boolean;
 }
 
 export interface Question {

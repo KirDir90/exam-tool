@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { TicketCard } from '../components/TicketCard';
+import { StatsPanel } from '../components/StatsPanel';
+import { useStudyStatistics } from '../content/statistics';
 import { getSubjects, getSubjectQuestions, getTickets } from '../content/loadTicket';
 
 export function SubjectPage() {
@@ -9,14 +11,21 @@ export function SubjectPage() {
   const subject = getSubjects().find((item) => item.id === subjectId);
   const tickets = getTickets(subjectId);
   const questionCount = getSubjectQuestions(subjectId).length;
+  const statistics = useStudyStatistics();
   const [quantityMode, setQuantityMode] = useState('5');
   const [customQuantity, setCustomQuantity] = useState('');
+  const [ticketFilter, setTicketFilter] = useState('all');
 
   if (!subject) return <div className="container page"><h1>Предмет не найден</h1><Link to="/">На главную</Link></div>;
 
   const presets = [5, 10, 15, 20].filter((count) => count < questionCount);
   const selectedQuantity = quantityMode === 'custom' ? Number(customQuantity) : quantityMode === 'all' ? questionCount : Number(quantityMode);
   const quantityIsValid = Number.isInteger(selectedQuantity) && selectedQuantity > 0 && selectedQuantity <= questionCount;
+  const completedTicketIds = statistics.completedTickets[subjectId] ?? [];
+  const filteredTickets = tickets.filter((ticket) => {
+    const completed = completedTicketIds.includes(ticket.id);
+    return ticketFilter === 'all' || (ticketFilter === 'completed' && completed) || (ticketFilter === 'incomplete' && !completed);
+  });
 
   return (
     <div className="container page">
@@ -59,10 +68,25 @@ export function SubjectPage() {
           <p className="muted">В этом предмете пока нет вопросов для экзамена.</p>
         )}
       </section>
+      <StatsPanel subjects={[subject]} title="Статистика предмета" />
       {tickets.length > 0 ? (
-        <section className="ticket-list" aria-label="Экзаменационные билеты">
-          {tickets.map((ticket) => <TicketCard key={ticket.id} subjectId={subjectId} ticket={ticket} />)}
-        </section>
+        <>
+          <div className="ticket-filter">
+            <label htmlFor="ticket-filter">Показать билеты</label>
+            <select id="ticket-filter" value={ticketFilter} onChange={(event) => setTicketFilter(event.target.value)}>
+              <option value="all">Все</option>
+              <option value="completed">Изученные</option>
+              <option value="incomplete">Не изученные</option>
+            </select>
+          </div>
+          {filteredTickets.length > 0 ? (
+            <section className="ticket-list" aria-label="Экзаменационные билеты">
+              {filteredTickets.map((ticket) => <TicketCard key={ticket.id} subjectId={subjectId} ticket={ticket} />)}
+            </section>
+          ) : (
+            <div className="empty-state"><p>Билетов в этой категории пока нет.</p></div>
+          )}
+        </>
       ) : (
         <div className="empty-state"><h2>Билеты пока не добавлены</h2><p>Список появится здесь после подготовки материалов.</p></div>
       )}

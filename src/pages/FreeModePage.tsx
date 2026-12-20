@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getSubjectQuestions, getSubjects } from '../content/loadTicket';
+import { addFreeModeAnswer, useStudyStatistics } from '../content/statistics';
 import type { Question } from '../content/types';
 
 function shuffleQuestions(items: Question[]): Question[] {
@@ -12,17 +13,26 @@ function shuffleQuestions(items: Question[]): Question[] {
   return shuffled;
 }
 
+function percentage(correct: number, answered: number): string {
+  return answered > 0 ? `${Math.round((correct / answered) * 100)}%` : '—';
+}
+
 export function FreeModePage() {
   const { subjectId = '' } = useParams();
   const subject = getSubjects().find((item) => item.id === subjectId);
+  const statistics = useStudyStatistics();
   const [questions, setQuestions] = useState<Question[]>(() => shuffleQuestions(getSubjectQuestions(subjectId)));
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
+  const [correctCount, setCorrectCount] = useState(0);
+  const [answeredCount, setAnsweredCount] = useState(0);
 
   useEffect(() => {
     setQuestions(shuffleQuestions(getSubjectQuestions(subjectId)));
     setCurrentIndex(0);
     setSelectedAnswer(null);
+    setCorrectCount(0);
+    setAnsweredCount(0);
   }, [subjectId]);
 
   if (!subject) {
@@ -33,6 +43,8 @@ export function FreeModePage() {
     setQuestions(shuffleQuestions(getSubjectQuestions(subjectId)));
     setCurrentIndex(0);
     setSelectedAnswer(null);
+    setCorrectCount(0);
+    setAnsweredCount(0);
   };
 
   if (questions.length === 0) {
@@ -48,6 +60,9 @@ export function FreeModePage() {
   const question = questions[Math.min(currentIndex, questions.length - 1)];
   const isAnswered = selectedAnswer !== null;
   const isCorrect = selectedAnswer === question.correctAnswer;
+  const previousStats = statistics.freeMode[subjectId] ?? { correct: 0, answered: 0, sessions: 0 };
+  const incorrectCount = answeredCount - correctCount;
+  const totalIncorrect = previousStats.answered - previousStats.correct;
 
   return (
     <div className="container page free-mode-page">
@@ -57,10 +72,19 @@ export function FreeModePage() {
         <h1>Свободный режим</h1>
         <p>Случайные вопросы из всех билетов. Каждый вопрос встречается не более одного раза за сессию.</p>
       </section>
+      <section className="stats-panel free-mode-statistics" aria-label="Статистика свободного режима">
+        <h2>Статистика свободного режима</h2>
+        <div className="stats-grid">
+          <div className="stat-item"><span>Правильно</span><strong>{previousStats.correct}</strong></div>
+          <div className="stat-item"><span>Неправильно</span><strong>{totalIncorrect}</strong></div>
+          <div className="stat-item"><span>Доля правильных</span><strong>{percentage(previousStats.correct, previousStats.answered)}</strong></div>
+        </div>
+        <p className="muted">Статистика обновляется после каждого ответа, включая незавершённые сессии.</p>
+      </section>
       {isFinished ? (
         <section className="empty-state free-mode-finished">
           <h2>Вопросы закончились!</h2>
-          <p>Вы ответили на все {questions.length} вопросов этой сессии.</p>
+          <p>В этой сессии: правильно — {correctCount}, неправильно — {incorrectCount}, доля правильных — {percentage(correctCount, answeredCount)}.</p>
           <button className="button" type="button" onClick={startNewSession}>Начать новую сессию</button>
           <Link className="back-link" to={`/subjects/${subjectId}`}>Вернуться к предмету</Link>
         </section>
@@ -99,7 +123,15 @@ export function FreeModePage() {
             )}
           </fieldset>
           {isAnswered && (
-            <button className="button" type="button" onClick={() => { setCurrentIndex((index) => index + 1); setSelectedAnswer(null); }}>
+            <button className="button" type="button" onClick={() => {
+              const nextCorrect = correctCount + (isCorrect ? 1 : 0);
+              const nextAnswered = answeredCount + 1;
+              setCorrectCount(nextCorrect);
+              setAnsweredCount(nextAnswered);
+              addFreeModeAnswer(subjectId, isCorrect, currentIndex + 1 === questions.length);
+              setCurrentIndex((index) => index + 1);
+              setSelectedAnswer(null);
+            }}>
               {currentIndex + 1 === questions.length ? 'Завершить сессию' : 'Следующий вопрос'}
             </button>
           )}

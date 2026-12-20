@@ -1,12 +1,27 @@
 import { Link } from 'react-router-dom';
 import type { TicketMeta } from '../content/types';
+import { useStudyStatistics, setTicketImportant } from '../content/statistics';
 
 export function TicketCard({ subjectId, ticket }: { subjectId: string; ticket: TicketMeta }) {
+  const statistics = useStudyStatistics();
+  const important = statistics.importantTickets[subjectId]?.includes(ticket.id) ?? false;
+
   return (
-    <Link className="card ticket-card" to={`/subjects/${subjectId}/tickets/${ticket.id}`}>
-      <span className="ticket-number">Билет {ticket.order}</span>
+    <article className={`card ticket-card${important ? ' is-important' : ''}`}>
+      <div className="ticket-card-meta">
+        <span className="ticket-number">Билет {ticket.order}</span>
+        <button
+          className={`ticket-important-toggle${important ? ' is-active' : ''}`}
+          type="button"
+          aria-pressed={important}
+          aria-label={important ? 'Убрать отметку важности' : 'Отметить билет как важный'}
+          onClick={() => setTicketImportant(subjectId, ticket.id, !important)}
+        >
+          {important ? '★ Важно' : '☆ Отметить важным'}
+        </button>
+      </div>
       <h2>{ticket.title}</h2>
-      <span className="card-link">Перейти к билету <span aria-hidden="true">→</span></span>
-    </Link>
+      <Link className="card-link" to={`/subjects/${subjectId}/tickets/${ticket.id}`}>Перейти к билету <span aria-hidden="true">→</span></Link>
+    </article>
   );
 }

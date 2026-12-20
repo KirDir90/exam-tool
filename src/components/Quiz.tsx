@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Question } from '../content/types';
 
-export function Quiz({ questions }: { questions: Question[] }) {
+export function Quiz({ questions, onComplete }: { questions: Question[]; onComplete?: (correct: number, total: number) => void }) {
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [checked, setChecked] = useState(false);
 
@@ -39,7 +39,7 @@ export function Quiz({ questions }: { questions: Question[] }) {
         );
       })}
       {!checked ? (
-        <button className="button" type="button" disabled={Object.keys(answers).length !== questions.length} onClick={() => setChecked(true)}>Проверить ответы</button>
+        <button className="button" type="button" disabled={Object.keys(answers).length !== questions.length} onClick={() => { setChecked(true); onComplete?.(score, questions.length); }}>Проверить ответы</button>
       ) : (
         <div className="quiz-result" role="status">
           <strong>Результат: {score} из {questions.length}</strong>
