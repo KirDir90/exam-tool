@@ -87,3 +87,11 @@ h2{letter-spacing:-.035em}
 :root[data-theme="dark"] .theme-toggle{background:#202838;color:#edf1fa}
 
 @media(max-width:420px){.header-actions{gap:8px}.theme-toggle{width:36px;height:36px}}
+
+/* Выделение изученных билетов в списке */
+.ticket-card.is-completed{border-color:#9bc9a8;background:linear-gradient(135deg,#f0faf2 0%,var(--surface) 78%)}
+.ticket-card.is-completed:hover{border-color:#65a879}
+.ticket-completed-label{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border:1px solid #b5d8bd;border-radius:999px;background:#e5f5e9;color:#24613b;font-size:.7rem;font-weight:800}
+:root[data-theme="dark"] .ticket-card.is-completed{border-color:#397b56;background:linear-gradient(135deg,#203d31 0%,var(--surface) 78%)}
+:root[data-theme="dark"] .ticket-card.is-completed:hover{border-color:#56a875}
+:root[data-theme="dark"] .ticket-completed-label{border-color:#397b56;background:#294b39;color:#a8e0bb}

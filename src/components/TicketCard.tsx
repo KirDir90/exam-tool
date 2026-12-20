@@ -5,11 +5,13 @@ import { useStudyStatistics, setTicketImportant } from '../content/statistics';
 export function TicketCard({ subjectId, ticket }: { subjectId: string; ticket: TicketMeta }) {
   const statistics = useStudyStatistics();
   const important = statistics.importantTickets[subjectId]?.includes(ticket.id) ?? false;
+  const completed = statistics.completedTickets[subjectId]?.includes(ticket.id) ?? false;
 
   return (
-    <article className={`card ticket-card${important ? ' is-important' : ''}`}>
+    <article className={`card ticket-card${important ? ' is-important' : ''}${completed ? ' is-completed' : ''}`}>
       <div className="ticket-card-meta">
         <span className="ticket-number">Билет {ticket.order}</span>
+        {completed && <span className="ticket-completed-label">✓ Изучен</span>}
         <button
           className={`ticket-important-toggle${important ? ' is-active' : ''}`}
           type="button"
