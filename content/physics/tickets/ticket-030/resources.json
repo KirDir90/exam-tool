@@ -1,20 +1,20 @@
 {
   "resources": [
     {
-      "id": "physics-rotational-work-lektorium",
-      "title": "Основы динамики абсолютно твёрдого тела. Продолжение",
-      "author": "Евгений Бутиков, СПбГУ",
-      "type": "video",
-      "url": "[https://www.lektorium.tv/lecture/13108](https://www.lektorium.tv/lecture/13108)",
-      "description": "Русскоязычная лекция о динамике вращения твёрдого тела вокруг фиксированной оси. Рассматриваются моменты внешних сил, динамика вращения и энергетические соотношения, применяемые при вычислении работы сил."
+      "id": "mephi-rotational-work-030",
+      "title": "Физические основы механики. 7.2. Работа внешних сил при вращении твёрдого тела",
+      "author": "НИЯУ МИФИ",
+      "type": "course",
+      "url": "https\u003a\u002f\u002fonline.mephi.ru/courses/physics/osnovi_mehaniki/data/lecture/7/p2.html",
+      "description": "Раздел официального курса МИФИ с выводом элементарной работы внешних сил при вращении твёрдого тела вокруг неподвижной оси. Рассматривается связь работы с моментом силы и угловым перемещением."
     },
     {
-      "id": "physics-rotational-work-mephi",
-      "title": "Работа внешних сил при вращении твёрдого тела",
+      "id": "mephi-rotation-inertia-030",
+      "title": "Физические основы механики. 7.1. Динамика вращения вокруг неподвижной оси",
       "author": "НИЯУ МИФИ",
-      "type": "article",
-      "url": "[https://online.mephi.ru/courses/physics/osnovi_mehaniki/data/lecture/7/p2.html](https://online.mephi.ru/courses/physics/osnovi_mehaniki/data/lecture/7/p2.html)",
-      "description": "Русскоязычный учебный материал НИЯУ МИФИ с выводом элементарной работы внешних сил при вращении твёрдого тела вокруг неподвижной оси. Непосредственно раскрывает связь работы с тангенциальными силами и угловым перемещением."
+      "type": "course",
+      "url": "https\u003a\u002f\u002fonline.mephi.ru/courses/physics/osnovi_mehaniki/data/lecture/7/p1.html",
+      "description": "Дополнительный материал о моменте силы и динамике вращения вокруг неподвижной оси, связывающий действие внешних сил с изменением вращательного движения."
     }
   ]
 }
