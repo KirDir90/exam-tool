@@ -21,18 +21,44 @@ export function FreeModePage() {
   const { subjectId = '' } = useParams();
   const subject = getSubjects().find((item) => item.id === subjectId);
   const statistics = useStudyStatistics();
-  const [questions, setQuestions] = useState<Question[]>(() => shuffleQuestions(getSubjectQuestions(subjectId)));
+  const [allQuestions, setAllQuestions] = useState<Question[]>([]);
+  const [questions, setQuestions] = useState<Question[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [answeredCount, setAnsweredCount] = useState(0);
 
   useEffect(() => {
-    setQuestions(shuffleQuestions(getSubjectQuestions(subjectId)));
+    let cancelled = false;
+    setLoading(true);
+    setLoadError(false);
+    setAllQuestions([]);
+    setQuestions([]);
     setCurrentIndex(0);
     setSelectedAnswer(null);
     setCorrectCount(0);
     setAnsweredCount(0);
+
+    getSubjectQuestions(subjectId)
+      .then((loadedQuestions) => {
+        if (!cancelled) {
+          setAllQuestions(loadedQuestions);
+          setQuestions(shuffleQuestions(loadedQuestions));
+          setLoading(false);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setLoadError(true);
+          setLoading(false);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
   }, [subjectId]);
 
   if (!subject) {
@@ -40,12 +66,20 @@ export function FreeModePage() {
   }
 
   const startNewSession = () => {
-    setQuestions(shuffleQuestions(getSubjectQuestions(subjectId)));
+    setQuestions(shuffleQuestions(allQuestions));
     setCurrentIndex(0);
     setSelectedAnswer(null);
     setCorrectCount(0);
     setAnsweredCount(0);
   };
+
+  if (loading) {
+    return <div className="container page"><p className="muted">Загрузка вопросов…</p></div>;
+  }
+
+  if (loadError) {
+    return <div className="container page"><h1>Не удалось загрузить вопросы</h1><p className="muted">Попробуйте обновить страницу.</p><Link className="back-link" to={`/subjects/${subjectId}`}>← К предмету</Link></div>;
+  }
 
   if (questions.length === 0) {
     return (

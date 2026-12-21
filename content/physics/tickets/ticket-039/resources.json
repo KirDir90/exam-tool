@@ -1,0 +1,12 @@
+{
+  "resources": [
+    {
+      "id": "resource-1",
+      "title": "Mechanics — Relativistic Effects. Relativistic Mechanics",
+      "author": "В. А. Овчинкин, Лекторий МФТИ",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=_kG7ns7J2MQ",
+      "description": "Раздел Lorentz Length Contraction начинается с 16:47. Рассматриваются лоренцево сокращение длины и релятивистская механика; материал дополняет изучение преобразований Лоренца и зависимости продольной длины движущегося тела от скорости."
+    }
+  ]
+}

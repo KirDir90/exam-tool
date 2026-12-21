@@ -3,14 +3,14 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { TicketCard } from '../components/TicketCard';
 import { StatsPanel } from '../components/StatsPanel';
 import { useStudyStatistics } from '../content/statistics';
-import { getSubjects, getSubjectQuestions, getTickets } from '../content/loadTicket';
+import { getSubjects, getSubjectQuestionCount, getTickets } from '../content/loadTicket';
 
 export function SubjectPage() {
   const { subjectId = '' } = useParams();
   const navigate = useNavigate();
   const subject = getSubjects().find((item) => item.id === subjectId);
   const tickets = getTickets(subjectId);
-  const questionCount = getSubjectQuestions(subjectId).length;
+  const questionCount = getSubjectQuestionCount(subjectId);
   const statistics = useStudyStatistics();
   const [quantityMode, setQuantityMode] = useState('5');
   const [customQuantity, setCustomQuantity] = useState('');

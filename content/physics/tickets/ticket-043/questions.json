@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "physics-relativistic-energy-q001",
+      "type": "single-choice",
+      "question": "Как выражается полная энергия свободной частицы с массой покоя m и скоростью v?",
+      "options": [
+        "E = mv²/2",
+        "E = γmc²",
+        "E = mc²/γ",
+        "E = γmv"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Полная энергия свободной релятивистской частицы равна E = γmc², где γ = 1/√(1 − v²/c²). При v = 0 она принимает значение энергии покоя mc²."
+    },
+    {
+      "id": "physics-relativistic-energy-q002",
+      "type": "single-choice",
+      "question": "Какова релятивистская кинетическая энергия частицы с массой покоя m?",
+      "options": [
+        "T = γmc²",
+        "T = mc²",
+        "T = (γ − 1)mc²",
+        "T = (γ + 1)mc²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Кинетическая энергия равна разности полной энергии и энергии покоя: T = E − E₀ = γmc² − mc² = (γ − 1)mc²."
+    },
+    {
+      "id": "physics-relativistic-energy-q003",
+      "type": "single-choice",
+      "question": "Какое соотношение связывает полную энергию E, импульс p и массу покоя m частицы?",
+      "options": [
+        "E² = p²c² + m²c⁴",
+        "E = pc + mc²",
+        "E² = p²c² − m²c⁴",
+        "E = p²/(2m)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Инвариантное энергетическое соотношение имеет вид E² = p²c² + m²c⁴. Оно следует из определений E = γmc² и p = γmv."
+    },
+    {
+      "id": "physics-relativistic-energy-q004",
+      "type": "single-choice",
+      "question": "Как записывается основное уравнение релятивистской динамики?",
+      "options": [
+        "F = ma",
+        "d p/dt = F",
+        "p = mv²",
+        "dE/dt = F"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Основное уравнение релятивистской динамики утверждает, что равнодействующая сила равна производной релятивистского импульса по времени: d p/dt = F, где p = γmv."
+    },
+    {
+      "id": "physics-relativistic-energy-q005",
+      "type": "single-choice",
+      "question": "Чему равна скорость изменения полной энергии частицы под действием силы F?",
+      "options": [
+        "dE/dt = F·v",
+        "dE/dt = F/v",
+        "dE/dt = F·p",
+        "dE/dt = mc²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Скорость изменения полной энергии равна мощности силы: dE/dt = F·v. Если сила перпендикулярна скорости, мощность равна нулю и энергия частицы не изменяется."
+    }
+  ]
+}

@@ -1,23 +1,49 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { Quiz } from '../components/Quiz';
 import { ResourceList } from '../components/ResourceList';
 import { getTheorySections, TheoryRenderer } from '../components/TheoryRenderer';
 import { getSubjects, getTicket, getTickets } from '../content/loadTicket';
+import type { TicketContent } from '../content/types';
 import { setTicketCompleted, useStudyStatistics } from '../content/statistics';
 
 export function TicketPage() {
   const { subjectId = '', ticketId = '' } = useParams();
   const subject = getSubjects().find((item) => item.id === subjectId);
-  const ticket = getTicket(subjectId, ticketId);
+  const [ticket, setTicket] = useState<TicketContent | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
+  const [isTocOpen, setIsTocOpen] = useState(false);
+  const statistics = useStudyStatistics();
+
+  useEffect(() => {
+    let cancelled = false;
+    setIsLoading(true);
+    setTicket(null);
+    setIsTocOpen(false);
+
+    getTicket(subjectId, ticketId)
+      .then((loadedTicket) => {
+        if (!cancelled) setTicket(loadedTicket);
+      })
+      .catch(() => {
+        if (!cancelled) setTicket(null);
+      })
+      .finally(() => {
+        if (!cancelled) setIsLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [subjectId, ticketId]);
+
   const tickets = getTickets(subjectId);
   const ticketIndex = tickets.findIndex((item) => item.id === ticketId);
   const previousTicket = ticketIndex > 0 ? tickets[ticketIndex - 1] : null;
   const nextTicket = ticketIndex >= 0 && ticketIndex < tickets.length - 1 ? tickets[ticketIndex + 1] : null;
   const sections = ticket ? getTheorySections(ticket.theory) : [];
-  const [isTocOpen, setIsTocOpen] = useState(false);
-  const statistics = useStudyStatistics();
   const isCompleted = (statistics.completedTickets[subjectId] ?? []).includes(ticketId);
+
   const renderTicketNavigation = () => (
     <nav className="ticket-navigation" aria-label="Навигация между билетами">
       {previousTicket ? (
@@ -33,7 +59,15 @@ export function TicketPage() {
     </nav>
   );
 
-  if (!subject || !ticket) {
+  if (!subject) {
+    return <div className="container page"><h1>Предмет не найден</h1><Link to="/">На главную</Link></div>;
+  }
+
+  if (isLoading) {
+    return <div className="container page"><p className="muted">Загрузка билета...</p></div>;
+  }
+
+  if (!ticket) {
     return <div className="container page"><h1>Билет не найден</h1><Link to={`/subjects/${subjectId}`}>Вернуться к предмету</Link></div>;
   }
 

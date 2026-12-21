@@ -1,18 +1,29 @@
 import type { Question, Resource, Subject, TicketContent, TicketMeta } from './types';
+import questionCounts from './questionCounts.generated.json';
 
 const subjectFiles = import.meta.glob<{ default: { subjects: Subject[] } }>(
   '../../content/subjects.json',
   { eager: true },
 );
 
-const jsonFiles = import.meta.glob<{ default: unknown }>(
-  '../../content/**/**/*.json',
+const ticketFiles = import.meta.glob<{ default: TicketMeta }>(
+  '../../content/**/ticket.json',
   { eager: true },
 );
 
-const markdownFiles = import.meta.glob<{ default: string }>(
+const questionFiles = import.meta.glob<{ questions: Question[] }>(
+  '../../content/**/questions.json',
+  { import: 'default' },
+);
+
+const resourceFiles = import.meta.glob<{ resources: Resource[] }>(
+  '../../content/**/resources.json',
+  { import: 'default' },
+);
+
+const markdownFiles = import.meta.glob<string>(
   '../../content/**/**/*.md',
-  { eager: true, query: '?raw' },
+  { query: '?raw', import: 'default' },
 );
 
 export function getSubjects(): Subject[] {
@@ -22,25 +33,31 @@ export function getSubjects(): Subject[] {
 
 export function getTickets(subjectId: string): TicketMeta[] {
   const prefix = `../../content/${subjectId}/tickets/`;
-  return Object.entries(jsonFiles)
-    .filter(([path]) => path.startsWith(prefix) && path.endsWith('/ticket.json'))
-    .map(([, module]) => module.default as TicketMeta)
+  return Object.entries(ticketFiles)
+    .filter(([path]) => path.startsWith(prefix))
+    .map(([, module]) => module.default)
     .sort((a, b) => a.order - b.order);
 }
 
-export function getTicket(subjectId: string, ticketId: string): TicketContent | null {
+export function getSubjectQuestionCount(subjectId: string): number {
+  const counts = questionCounts as Record<string, Record<string, number>>;
+  return Object.values(counts[subjectId] ?? {}).reduce((total, count) => total + count, 0);
+}
+
+export async function getTicket(subjectId: string, ticketId: string): Promise<TicketContent | null> {
   const base = `../../content/${subjectId}/tickets/${ticketId}/`;
-  const readJson = <T,>(name: string): T | null => {
-    const entry = jsonFiles[`${base}${name}`];
-    return entry ? (entry.default as T) : null;
-  };
+  const meta = ticketFiles[`${base}ticket.json`]?.default;
+  const loadQuestions = questionFiles[`${base}questions.json`];
+  const loadResources = resourceFiles[`${base}resources.json`];
+  const loadTheory = markdownFiles[`${base}theory.md`];
 
-  const meta = readJson<TicketMeta>('ticket.json');
-  const questionsData = readJson<{ questions: Question[] }>('questions.json');
-  const resourcesData = readJson<{ resources: Resource[] }>('resources.json');
-  const theory = markdownFiles[`${base}theory.md`]?.default;
+  if (!meta || !loadTheory) return null;
 
-  if (!meta || theory === undefined) return null;
+  const [theory, questionsData, resourcesData] = await Promise.all([
+    loadTheory(),
+    loadQuestions ? loadQuestions() : Promise.resolve(null),
+    loadResources ? loadResources() : Promise.resolve(null),
+  ]);
 
   return {
     meta,
@@ -50,12 +67,19 @@ export function getTicket(subjectId: string, ticketId: string): TicketContent | 
   };
 }
 
-export function getSubjectQuestions(subjectId: string): Question[] {
-  return getTickets(subjectId).flatMap((ticket) => {
-    const content = getTicket(subjectId, ticket.id);
-    return (content?.questions ?? []).map((question) => ({
-      ...question,
-      id: `${ticket.id}-${question.id}`,
-    }));
-  });
+export async function getSubjectQuestions(subjectId: string): Promise<Question[]> {
+  const tickets = getTickets(subjectId);
+  const loadedQuestions = await Promise.all(
+    tickets.map(async (ticket) => {
+      const path = `../../content/${subjectId}/tickets/${ticket.id}/questions.json`;
+      const loadQuestions = questionFiles[path];
+      if (!loadQuestions) return [];
+      const data = await loadQuestions();
+      return (data.questions ?? []).map((question) => ({
+        ...question,
+        id: `${ticket.id}-${question.id}`,
+      }));
+    }),
+  );
+  return loadedQuestions.flat();
 }
