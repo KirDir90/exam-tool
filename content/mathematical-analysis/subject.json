@@ -1,5 +1,9 @@
 {
   "id": "mathematical-analysis",
   "title": "Математический анализ",
-  "tickets": []
+  "tickets": [
+    "ticket-001",
+    "ticket-002",
+    "ticket-003"
+  ]
 }

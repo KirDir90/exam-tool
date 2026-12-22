@@ -1,4 +1,9 @@
 {
+  "mathematical-analysis": {
+    "ticket-001": 5,
+    "ticket-002": 5,
+    "ticket-003": 5
+  },
   "physics": {
     "ticket-001": 5,
     "ticket-002": 5,
