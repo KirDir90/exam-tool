@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "pravdin-analysis-arithmetic-properties-functions",
+      "title": "§ 3.4 Арифметические свойства пределов функций | Конс. 6 | Правдин К.В. | НОЦМ ИТМО",
+      "author": "Правдин К. В. (ИТМО)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=jl11wEX8sm4",
+      "description": "Консультация § 3.4 курса математического анализа ИТМО (лектор К. В. Правдин): арифметические свойства пределов функций (17:10)."
+    },
+    {
+      "id": "aleksandrov-analysis-function-limit-arithmetic",
+      "title": "Свойства пределов функции, связанные с арифметическими операциями. Предел и непрерывность. Часть 25",
+      "author": "Андрей Александров",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Ywk9beS9zkY",
+      "description": "Короткий (4:29) разбор арифметических свойств пределов функции: предел суммы, разности, произведения, частного."
+    },
+    {
+      "id": "mama-ya-geine-analysis-function-limit-properties",
+      "title": "Мама, я Гейне! #09 Свойства пределов функций",
+      "author": "Дерзай знать!",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=-jJltO-EjuA",
+      "description": "Выпуск цикла «Мама, я Гейне!» о свойствах пределов функций (1:30:41): подробный разбор теории пределов функций."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-bolzano-cauchy-intermediate",
+      "title": "16. Теорема Больцано–Коши о промежуточных значениях непрерывной на промежутке функции",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=aiFy42wVWTA",
+      "description": "Разбор теоремы Больцано–Коши о промежуточных значениях непрерывной функции (9:15)."
+    },
+    {
+      "id": "pymathru-first-bolzano-cauchy",
+      "title": "Первая теорема Больцано-Коши",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=BTtVxpKooi4",
+      "description": "Первая теорема Больцано–Коши (о нуле): если функция непрерывна на отрезке [a; b] и принимает на его концах значения разных знаков, то существует точка c ∈ [a; b], в которой f(c) = 0 (8:06)."
+    },
+    {
+      "id": "pymathru-second-bolzano-cauchy",
+      "title": "Вторая теорема Больцано-Коши",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=eRcAGFvDftI",
+      "description": "Вторая теорема Больцано–Коши (о промежуточном значении): если функция определена и непрерывна на отрезке [a; b], то для любого C между f(a) и f(b) существует c ∈ [a; b], что f(c) = C (4:38)."
+    },
+    {
+      "id": "mephist-economist-analysis-lecture-11-zero-of-function",
+      "title": "Лекция 11. Нуль непрерывной функции, теоремa Вейерштрасса 3, монотонные функции, производная",
+      "author": "МИФИст-экономист",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=pxIvzCkfFWw",
+      "description": "Лекция 11 курса «Математический анализ» (МИФИст-экономист): нуль непрерывной функции (теорема Больцано–Коши), далее — монотонные функции и производная (1:36:02)."
+    }
+  ]
+}

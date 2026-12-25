@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-first-remarkable-q001",
+      "type": "single-choice",
+      "question": "Чему равен первый замечательный предел lim(x→0) (sin x)/x?",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "Предел не существует"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Теорема 4.4 (с. 134): lim(x→0) (sin x)/x = 1. Доказательство опирается на неравенства cos x < (sin x)/x < 1 и лемму 3 о «зажатой» функции."
+    },
+    {
+      "id": "analysis-first-remarkable-q002",
+      "type": "single-choice",
+      "question": "Какие неравенства используются при доказательстве первого замечательного предела?",
+      "options": [
+        "cos x < (sin x)/x < 1 при 0 < |x| < π/2",
+        "sin x < cos x < (sin x)/x при 0 < x < π/2",
+        "0 < (sin x)/x < cos x при 0 < x < π/2",
+        "(sin x)/x > 1 при 0 < x < π/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Из 0 < sin x < x < tg x при 0 < x < π/2 делением на sin x > 0 получаем cos x < (sin x)/x < 1; те же неравенства верны и при −π/2 < x < 0."
+    },
+    {
+      "id": "analysis-first-remarkable-q003",
+      "type": "single-choice",
+      "question": "Чему равен lim(x→0) (1 − cos x)/x²?",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "∞"
+      ],
+      "correctAnswer": 0,
+      "explanation": "1 − cos x = 2 sin²(x/2), поэтому (1 − cos x)/x² = (1/2)·(sin(x/2)/(x/2))² → 1/2 по первому замечательному пределу."
+    },
+    {
+      "id": "analysis-first-remarkable-q004",
+      "type": "single-choice",
+      "question": "Чему равен lim(x→0) (sin 3x)/x?",
+      "options": [
+        "3",
+        "1",
+        "1/3",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(sin 3x)/x = 3·(sin 3x)/(3x) → 3·1 = 3 при x → 0 (следствие первого замечательного предела)."
+    },
+    {
+      "id": "analysis-first-remarkable-q005",
+      "type": "single-choice",
+      "question": "Чему равен lim(x→∞) (sin x)/x?",
+      "options": [
+        "0",
+        "1",
+        "∞",
+        "Предел не существует"
+      ],
+      "correctAnswer": 0,
+      "explanation": "При x → ∞ это не первый замечательный предел: |sin x| ≤ 1, а 1/x → 0, поэтому (sin x)/x → 0. Первый замечательный предел относится к x → 0."
+    }
+  ]
+}

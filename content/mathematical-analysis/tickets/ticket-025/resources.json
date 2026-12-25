@@ -1,0 +1,36 @@
+{
+  "resources": [
+    {
+      "id": "vmk-analysis-lecture-10-asymptotics",
+      "title": "Асимптотика функций. Порядок малости. о-малое. О-большое. Непрерывные функции. Лекция №10",
+      "author": "Фомичёв В. В. (ВМК МГУ)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=lXOjEgYSRiI",
+      "description": "Лекция №10 курса «Математический анализ I» ВМК МГУ (лектор В. В. Фомичёв): асимптотика функций, порядок малости, о-малое, О-большое (1:45:24)."
+    },
+    {
+      "id": "eliseeva-analysis-comparison-infinitesimals",
+      "title": "40. Сравнение бесконечно малых / о малое и О большое",
+      "author": "N Eliseeva",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=qAodLwtZ3pE",
+      "description": "Сравнение бесконечно малых: о малое и О большое (18:49) — по названию и теме выпуска."
+    },
+    {
+      "id": "aleksandrov-analysis-comparison-equivalent",
+      "title": "Сравнение бесконечно малых функций. Теоремы о пределах эквивалентных бесконечно малых.",
+      "author": "Андрей Александров",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ubsac_Sf0Z4",
+      "description": "Лекция (30:35): сравнение бесконечно малых функций и теоремы о пределах эквивалентных бесконечно малых."
+    },
+    {
+      "id": "eliseeva-analysis-principal-part",
+      "title": "48. Главная часть суммы бесконечно малых функций / Пределы через эквивалентности",
+      "author": "N Eliseeva",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=snEOOwWJ4ek",
+      "description": "По описанию автора: как найти главную часть бесконечно малой функции, что такое главная часть суммы бесконечно малых функций, вычисление пределов с помощью эквивалентных бесконечно малых (18:03)."
+    }
+  ]
+}

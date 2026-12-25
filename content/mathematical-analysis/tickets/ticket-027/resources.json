@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "trushin-analysis-composite-function-continuity",
+      "title": "Предел сложной функции. Непрерывность сложной функции | матан #020",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=o44ojhf7FoU",
+      "description": "Выпуск цикла Трушина о пределе сложной функции и непрерывности сложной функции (20:52)."
+    },
+    {
+      "id": "teachin-analysis-fomenko-lecture-11-continuity",
+      "title": "Фоменко Т. Н. — Математический анализ. Часть 1 — 11. Предел сложной функции. Непрерывность функции",
+      "author": "Фоменко Т. Н. (Teach-in)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
+      "description": "Лекция с таймкодами: арифметические операции над функциями, имеющими конечный предел, и предел сложной функции (00:28:40), непрерывность функции в точке (01:00:22), точки разрыва и их классификация (01:12:19)."
+    },
+    {
+      "id": "filatova-analysis-composite-continuity",
+      "title": "21. Непрерывность сложной функции",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=bxWevkzxmrY",
+      "description": "Непрерывность сложной функции: теоремы о пределе сложной функции и контрпример (8:28) — по описанию автора."
+    }
+  ]
+}
