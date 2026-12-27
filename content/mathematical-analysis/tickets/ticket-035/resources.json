@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-differentiation-rules",
+      "title": "20. Правила дифференцирования. Производная сложной функции",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=eRcAGFvDftI",
+      "description": "Разбор правил дифференцирования и производной сложной функции (12:30)."
+    },
+    {
+      "id": "trushin-analysis-chain-rule",
+      "title": "Правило цепочки. Производная сложной функции | матан #026",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Y2grttuQMgQ",
+      "description": "Правило цепочки, производная сложной функции, примеры (10:45)."
+    },
+    {
+      "id": "pymathru-differentiation-rules",
+      "title": "Таблица производных и правила дифференцирования",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=JP4n_SykyWA",
+      "description": "Таблица производных элементарных функций, правило произведения, частного, цепочки (14:10)."
+    }
+  ]
+}

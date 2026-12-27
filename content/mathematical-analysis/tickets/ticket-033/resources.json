@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-elementary-functions",
+      "title": "18. Элементарные функции. Непрерывность элементарных функций",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=BTtVxpKooi4",
+      "description": "Разбор элементарных функций и их непрерывности (10:15)."
+    },
+    {
+      "id": "trushin-analysis-elementary-functions",
+      "title": "Элементарные функции | матан #024",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=tU810Qs5Jxs",
+      "description": "Элементарные функции, области определения, непрерывность (11:20)."
+    },
+    {
+      "id": "pymathru-elementary-functions",
+      "title": "Элементарные функции и их свойства",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=snEOOwWJ4ek",
+      "description": "Элементарные функции: определение, примеры, области определения (7:50)."
+    }
+  ]
+}

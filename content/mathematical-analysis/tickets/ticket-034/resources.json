@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-derivative-definition",
+      "title": "19. Производная функции. Определение и геометрический смысл",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=aiFy42wVWTA",
+      "description": "Разбор определения производной, геометрического и механического смысла (11:05)."
+    },
+    {
+      "id": "trushin-analysis-derivative",
+      "title": "Производная функции. Определение и примеры | матан #025",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=YzFKUOOGtgU",
+      "description": "Определение производной, геометрический смысл, вычисление по определению (13:40)."
+    },
+    {
+      "id": "pymathru-derivative-geometric",
+      "title": "Геометрический смысл производной. Касательная к графику",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=uVq6eQGneVI",
+      "description": "Касательная к графику функции, производная как наклон касательной (6:20)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "mephist-economist-analysis-lecture-11-monotone-derivative",
+      "title": "Лекция 11. Нуль непрерывной функции, теорема Вейерштрасса 3, монотонные функции, производная",
+      "author": "МИФИст-экономист",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=pxIvzCkfFWw",
+      "description": "Лекция 11 курса «Математический анализ» (МИФИст-экономист): монотонные функции и производная (1:36:02)."
+    },
+    {
+      "id": "trushin-analysis-monotone-functions",
+      "title": "Монотонные функции. Пределы монотонных функций | матан",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=bxWevkzxmrY",
+      "description": "Монотонные функции, существование односторонних пределов, примеры (8:42)."
+    },
+    {
+      "id": "aleksandrov-analysis-monotone-functions",
+      "title": "Монотонные функции. Предел и непрерывность. Часть 35",
+      "author": "Андрей Александров",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=o44ojhf7FoU",
+      "description": "Часть 35 цикла «Предел и непрерывность»: монотонные функции и их свойства (15:30)."
+    }
+  ]
+}

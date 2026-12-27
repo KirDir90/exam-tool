@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-diffrules-q001",
+      "type": "single-choice",
+      "question": "Каково правило дифференцирования произведения двух функций?",
+      "options": [
+        "(u · v)' = u' · v + u · v'",
+        "(u · v)' = u' · v'",
+        "(u · v)' = u' / v'",
+        "(u · v)' = u · v'"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Правило Либница: производная произведения равна производной первого на второй плюс первый на производную второго."
+    },
+    {
+      "id": "analysis-diffrules-q002",
+      "type": "single-choice",
+      "question": "Каково правило дифференцирования сложной (композитной) функции?",
+      "options": [
+        "(f ∘ g)'(x₀) = f'(g(x₀)) · g'(x₀)",
+        "(f ∘ g)'(x₀) = f'(x₀) · g'(x₀)",
+        "(f ∘ g)'(x₀) = f'(g(x₀)) + g'(x₀)",
+        "(f ∘ g)'(x₀) = f'(x₀) + g'(x₀)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Правило цепочки: производная внешней функции, взятая в внутренней, умножается на производную внутренней функции."
+    },
+    {
+      "id": "analysis-diffrules-q003",
+      "type": "single-choice",
+      "question": "y = sin(x²). Каково y'?",
+      "options": [
+        "2x · cos(x²)",
+        "cos(x²)",
+        "2x · sin(x²)",
+        "cos(2x)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Внешняя функция sin(u), внутренняя u = x². По правилу цепочки: y' = cos(x²) · 2x."
+    },
+    {
+      "id": "analysis-diffrules-q004",
+      "type": "single-choice",
+      "question": "y = x² · e^x. Каково y'?",
+      "options": [
+        "e^x · (x² + 2x)",
+        "2x · e^x",
+        "x² · e^x",
+        "2x · e^x + x²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "По правилу произведения: (x²)' · e^x + x² · (e^x)' = 2x·e^x + x²·e^x = e^x(x² + 2x)."
+    },
+    {
+      "id": "analysis-diffrules-q005",
+      "type": "single-choice",
+      "question": "Какое утверждение НЕ является правилом дифференцирования?",
+      "options": [
+        "(u · v)' = u' · v'",
+        "(u + v)' = u' + v'",
+        "(C · u)' = C · u'",
+        "(u / v)' = (u'v − uv') / v²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Произведение производных не равно производной произведения. Правильное правило произведения: (uv)' = u'v + uv'."
+    }
+  ]
+}

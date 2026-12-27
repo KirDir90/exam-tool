@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-inverse-function",
+      "title": "17. Обратные функции. Теорема о существовании обратной функции",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
+      "description": "Разбор обратных функций и теоремы о существовании обратной функции (9:30)."
+    },
+    {
+      "id": "trushin-analysis-inverse-functions",
+      "title": "Обратные функции. Теорема о существовании обратной функции | матан #023",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=bxWKR-FogBw",
+      "description": "Обратные функции, условия существования, примеры, графики (12:15)."
+    },
+    {
+      "id": "aleksandrov-analysis-inverse-functions",
+      "title": "Обратные функции. Предел и непрерывность. Часть 36",
+      "author": "Андрей Александров",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
+      "description": "Часть 36 цикла «Предел и непрерывность»: обратные функции и их свойства (18:40)."
+    }
+  ]
+}
