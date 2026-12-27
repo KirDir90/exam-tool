@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-substitution-q001",
+      "type": "single-choice",
+      "question": "Что такое метод подстановки (замены переменной) в интегрировании?",
+      "options": [
+        "Замена интегрируемой функции и дифференциала для приведения к табличному виду",
+        "Замена пределов интегрирования",
+        "Замена переменной только в ответе",
+        "Замена функции на её производную"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Метод подстановки: ∫f(u(x))u'(x)dx = ∫f(u)du, затем возвращаемся к x."
+    },
+    {
+      "id": "analysis-substitution-q002",
+      "type": "single-choice",
+      "question": "∫ 2x·e^(x²) dx = ? (через подстановку u = x²)",
+      "options": [
+        "e^(x²) + C",
+        "2e^(x²) + C",
+        "x·e^(x²) + C",
+        "e^(2x) + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "u = x², du = 2x dx, ∫e^u du = e^u + C = e^(x²) + C."
+    },
+    {
+      "id": "analysis-parts-q003",
+      "type": "single-choice",
+      "question": "Какая формула используется при интегрировании по частям?",
+      "options": [
+        "∫u dv = uv - ∫v du",
+        "∫u dv = uv + ∫v du",
+        "∫u dv = u/v - ∫v/u",
+        "∫u dv = u·v"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Стандартная формула интегрирования по частям."
+    },
+    {
+      "id": "analysis-parts-q004",
+      "type": "single-choice",
+      "question": "∫ x·e^x dx = ?",
+      "options": [
+        "e^x·(x - 1) + C",
+        "e^x·x + C",
+        "e^x + C",
+        "x²·e^x/2 + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "u = x, dv = e^x dx: ∫x·e^x dx = x·e^x - ∫e^x dx = e^x(x - 1) + C."
+    },
+    {
+      "id": "analysis-parts-q005",
+      "type": "single-choice",
+      "question": "Что означает правило LIATE при интегрировании по частям?",
+      "options": [
+        "Приоритет выбора u: логарифмы, обратные триг., алгебра, триг., показательные",
+        "Порядок записи ответов",
+        "Порядок пределов интегрирования",
+        "Порядок дифференцирования"
+      ],
+      "correctAnswer": 0,
+      "explanation": "LIATE помогает выбрать u так, чтобы оставшийся интеграл ∫v du был проще исходного."
+    }
+  ]
+}

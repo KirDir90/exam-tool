@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-tangent-normal",
+      "title": "21. Касательная и нормаль к графику функции",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=aiFy42wVWTA",
+      "description": "Разбор уравнения касательной и нормали к графику функции (8:20)."
+    },
+    {
+      "id": "trushin-analysis-tangent-normal",
+      "title": "Касательная и нормаль к графику функции | матан #027",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=YzFKUOOGtgU",
+      "description": "Уравнение касательной и нормали, примеры решения (9:15)."
+    },
+    {
+      "id": "aleksandrov-analysis-tangent-normal",
+      "title": "Касательная и нормаль. Предел и непрерывность. Часть 37",
+      "author": "Андрей Александров",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=o44ojhf7FoU",
+      "description": "Часть 37 цикла: касательная и нормаль к графику функции (11:40)."
+    }
+  ]
+}

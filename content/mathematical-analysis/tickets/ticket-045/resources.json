@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-definite-integral",
+      "title": "30. Определенный интеграл. Формула Ньютона-Лейбница",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=aiFy42wVWTA",
+      "description": "Разбор определенного интеграла и формулы Ньютона-Лейбница (11:50)."
+    },
+    {
+      "id": "trushin-analysis-definite-integral",
+      "title": "Определенный интеграл | матан #036",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=YzFKUOOGtgU",
+      "description": "Определение, свойства, формула Ньютона-Лейбница, примеры (13:20)."
+    },
+    {
+      "id": "pymathru-definite-integral",
+      "title": "Определенный интеграл и его свойства",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=uVq6eQGneVI",
+      "description": "Определенный интеграл, геометрический смысл, свойства (9:10)."
+    }
+  ]
+}

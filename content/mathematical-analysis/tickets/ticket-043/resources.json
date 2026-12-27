@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-indefinite-integral",
+      "title": "28. Неопределенный интеграл. Таблица интегралов",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=BTtVxpKooi4",
+      "description": "Разбор неопределенного интеграла и таблицы интегралов (10:15)."
+    },
+    {
+      "id": "trushin-analysis-indefinite-integral",
+      "title": "Неопределенный интеграл | матан #034",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=tU810Qs5Jxs",
+      "description": "Определение, свойства, таблица интегралов, примеры (12:05)."
+    },
+    {
+      "id": "pymathru-indefinite-integral",
+      "title": "Неопределенный интеграл и первообразная",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=snEOOwWJ4ek",
+      "description": "Первообразные, неопределенный интеграл, свойства (7:30)."
+    }
+  ]
+}

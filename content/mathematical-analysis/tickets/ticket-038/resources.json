@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-lhospital",
+      "title": "23. Формула Коши и правило Л'Опиталя",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=BTtVxpKooi4",
+      "description": "Разбор формулы Коши и правила Л'Опиталя для неопределенностей (11:10)."
+    },
+    {
+      "id": "trushin-analysis-lhospital",
+      "title": "Правило Л'Опиталя и формула Коши | матан #029",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=tU810Qs5Jxs",
+      "description": "Неопределенности 0/0 и ∞/∞, правило Л'Опиталя, примеры (10:50)."
+    },
+    {
+      "id": "pymathru-lhospital",
+      "title": "Правило Л'Опиталя. Разбор неопределенностей",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=snEOOwWJ4ek",
+      "description": "Разбор неопределенностей через правило Л'Опиталя (8:40)."
+    }
+  ]
+}

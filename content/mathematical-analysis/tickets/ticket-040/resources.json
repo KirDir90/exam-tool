@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-convex-inflection",
+      "title": "25. Вторая производная. Выпуклость и точки перегиба",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=pxIvzCkfFWw",
+      "description": "Разбор второй производной, выпуклости и точек перегиба (10:30)."
+    },
+    {
+      "id": "trushin-analysis-convex-inflection",
+      "title": "Выпуклость и точки перегиба | матан #031",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=bxWevkzxmrY",
+      "description": "Вторая производная, признаки выпуклости, точки перегиба (9:45)."
+    },
+    {
+      "id": "aleksandrov-analysis-convex-inflection",
+      "title": "Выпуклость и точки перегиба. Часть 40",
+      "author": "Андрей Александров",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=o44ojhf7FoU",
+      "description": "Часть 40 цикла «Производная и её применение»: выпуклость и точки перегиба (12:20)."
+    }
+  ]
+}

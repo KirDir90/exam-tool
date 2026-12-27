@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-monotone-extrema",
+      "title": "24. Монотонность и экстремумы функции через производную",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
+      "description": "Исследование функции на монотонность и экстремумы (12:00)."
+    },
+    {
+      "id": "trushin-analysis-monotone-extrema",
+      "title": "Экстремумы функции. Исследование по производной | матан #030",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=bxWKR-FogBw",
+      "description": "Критерий экстремума, исследование функции, примеры (13:15)."
+    },
+    {
+      "id": "aleksandrov-analysis-monotone-extrema",
+      "title": "Монотонность и экстремумы. Часть 39",
+      "author": "Андрей Александров",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
+      "description": "Часть 39 цикла «Производная и её применение»: монотонность и экстремумы (15:10)."
+    }
+  ]
+}
