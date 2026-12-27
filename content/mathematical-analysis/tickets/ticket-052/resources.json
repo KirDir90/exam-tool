@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-improper2",
+      "title": "Неправильные интегралы второго рода",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-improper2-1",
+      "description": "Разрыв функции на интервале, критерий сходимости (12:15)."
+    },
+    {
+      "id": "trushin-analysis-improper2",
+      "title": "Разрыв в интеграле | матан #052",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-improper2-2",
+      "description": "∫₀¹ dx/x^p, примеры сходимости (9:55)."
+    },
+    {
+      "id": "pymathru-improper2",
+      "title": "Несобственные интегралы второго вида",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-improper2-3",
+      "description": "Разрыв внутри интервала, задачи (7:20)."
+    }
+  ]
+}

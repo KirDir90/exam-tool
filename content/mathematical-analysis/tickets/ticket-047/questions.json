@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-rolle-q001",
+      "type": "single-choice",
+      "question": "Какие условия необходимы для применения теоремы Ферма?",
+      "options": [
+        "Функция дифференцируема на (a,b) и непрерывна на [a,b], f(a)=f(b)",
+        "Функция непрерывна на (a,b) и дифференцируема на [a,b]",
+        "Функция дифференцируема только на (a,b)",
+        "f(a) ≠ f(b)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Условия теоремы Ферма: f дифференцируема на (a,b), непрерывна на [a,b] и f(a)=f(b)"
+    },
+    {
+      "id": "analysis-rolle-q002",
+      "type": "single-choice",
+      "question": "Теорема Лагранжа гарантирует существование точки c, где",
+      "options": [
+        "f'(c) = 0",
+        "f'(c) = (f(b)-f(a))/(b-a)",
+        "f(c) = (f(b)-f(a))/(b-a)",
+        "f'(c) = f(b)-f(a)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Теорема Лагранжа: f'(c) = (f(b)-f(a))/(b-a) для некоторой c ∈ (a,b)"
+    },
+    {
+      "id": "analysis-rolle-q003",
+      "type": "single-choice",
+      "question": "Для функции f(x) = x² на отрезке [−1, 1] теорема Ферма:",
+      "options": [
+        "Не применяется, так как f(−1) ≠ f(1)",
+        "Применяется, c = 0",
+        "Применяется, c = 1",
+        "Применяется, c = −1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "f(−1) = 1, f(1) = 1, f(a)=f(b), поэтому теорема Ферма применяется, и c = 0 так как f'(0) = 0"
+    },
+    {
+      "id": "analysis-rolle-q004",
+      "type": "single-choice",
+      "question": "Что гарантирует теорема Ролля?",
+      "options": [
+        "При f(a)=f(b) existe c ∈ (a,b) с f'(c)=0",
+        "При f(a)≠f(b) existe c ∈ (a,b) с f'(c)=0",
+        "f'(c) = (f(b)-f(a))/(b-a) всегда",
+        "f(c) = 0 всегда"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Теорема Ролля: при f(a)=f(b) находим c ∈ (a,b) где f'(c)=0"
+    },
+    {
+      "id": "analysis-rolle-q005",
+      "type": "single-choice",
+      "question": "Какая из формул представляет теорему Лагранжа?",
+      "options": [
+        "f'(c) = (f(b)-f(a))/(b-a)",
+        "f'(c) = 0",
+        "∫_a^b f(x)dx = F(b)-F(a)",
+        "f(c) = (f(a)+f(b))/2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Формула теоремы Лагранжа: производная в точке c равна средней скорости изменения на [a,b]"
+    }
+  ]
+}

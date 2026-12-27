@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-area",
+      "title": "Площадь фигуры через определенный интеграл",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-area-1",
+      "description": "Площадь под графиком и между графиками, примеры (11:50)."
+    },
+    {
+      "id": "trushin-analysis-area",
+      "title": "Площадь через интеграл | матан #046",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-area-2",
+      "description": "Определение, формулы, типичные ошибки (10:30)."
+    },
+    {
+      "id": "pymathru-area",
+      "title": "Геометрический смысл определенного интеграла",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-area-3",
+      "description": "Площадь криволинейной трапеции (8:20)."
+    }
+  ]
+}

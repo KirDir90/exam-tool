@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-volume-q001",
+      "type": "single-choice",
+      "question": "Формула объема тела при вращении вокруг оси Ox:",
+      "options": [
+        "V = π∫[f(x)]²dx",
+        "V = ∫f(x)dx",
+        "V = 2π∫xf(x)dx",
+        "V = π∫f(x)dx"
+      ],
+      "correctAnswer": 0,
+      "explanation": "При вращении вокруг оси Ox объем вычисляется как интеграл площади поперечного сечения π[f(x)]²"
+    },
+    {
+      "id": "analysis-volume-q002",
+      "type": "single-choice",
+      "question": "Объем шара радиуса R:",
+      "options": [
+        "4/3πR³",
+        "4πR²",
+        "2/3πR³",
+        "πR²h"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Объем шара: V = 4/3πR³, получается при вращении semicircle вокруг оси"
+    },
+    {
+      "id": "analysis-volume-q003",
+      "type": "single-choice",
+      "question": "Метод цилиндрических оболочек для вращения вокруг Oy:",
+      "options": [
+        "V = 2π∫x·f(x)dx",
+        "V = π∫[f(x)]²dx",
+        "V = ∫f(x)dx",
+        "V = 2π∫f(x)dx"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Метод оболочек: V = 2π∫x·f(x)dx при вращении вокруг оси Oy"
+    },
+    {
+      "id": "analysis-volume-q004",
+      "type": "single-choice",
+      "question": "Что нужно помнить при вычислении объема вращения:",
+      "options": [
+        "Возводить функцию в квадрат",
+        "Интегрировать функцию как есть",
+        "Умножать на 2 без π",
+        "Не использовать π"
+      ],
+      "correctAnswer": 0,
+      "explanation": "В формуле объема функция возводится в квадрат: [f(x)]²"
+    },
+    {
+      "id": "analysis-volume-q005",
+      "type": "single-choice",
+      "question": "Объем конуса с радиусом r и высотой h:",
+      "options": [
+        "1/3πr²h",
+        "πr²h",
+        "2/3πr²h",
+        "πrh"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Объем конуса: V = 1/3πr²h, что в 3 раза меньше объема цилиндра с тем же основанием"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-arc-q001",
+      "type": "single-choice",
+      "question": "Формула длины дуги y = f(x) на [a, b]:",
+      "options": [
+        "∫√(1+[f'(x)]²)dx",
+        "∫√(1+f'(x))dx",
+        "∫f'(x)dx",
+        "∫√(1+f(x)²)dx"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Длина дуги: L = ∫ₐᵇ √(1+[f'(x)]²)dx"
+    },
+    {
+      "id": "analysis-arc-q002",
+      "type": "single-choice",
+      "question": "Длина окружности радиуса R:",
+      "options": [
+        "2πR",
+        "πR²",
+        "4πR",
+        "πR"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Длина окружности: L = 2πR"
+    },
+    {
+      "id": "analysis-arc-q003",
+      "type": "single-choice",
+      "question": "Для параметрической кривой x=x(t), y=y(t):",
+      "options": [
+        "∫√([x'(t)]²+[y'(t)]²)dt",
+        "∫√(x'(t)+y'(t))dt",
+        "∫(x'(t)+y'(t))dt",
+        "∫√(x'(t)²-y'(t)²)dt"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Параметрическая длина дуги: L = ∫√([x'(t)]²+[y'(t)]²)dt"
+    },
+    {
+      "id": "analysis-arc-q004",
+      "type": "single-choice",
+      "question": "Какое условие необходимо для длины дуги y=f(x):",
+      "options": [
+        "f continuously дифференцируема на [a,b]",
+        "f непрерывна",
+        "f дифференцируема",
+        "f ограничена"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Функция должна быть continuously дифференцируема (непрерывная производная)"
+    },
+    {
+      "id": "analysis-arc-q005",
+      "type": "single-choice",
+      "question": "Длина дуги в полярных координатах r=r(φ):",
+      "options": [
+        "∫√(r²+[r'(φ)]²)dφ",
+        "∫√(r²-r'(φ)²)dφ",
+        "∫r(φ)dφ",
+        "∫√(1+[r'(φ)]²)dφ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Полярная длина дуги: L = ∫√(r²+[r'(φ)]²)dφ"
+    }
+  ]
+}

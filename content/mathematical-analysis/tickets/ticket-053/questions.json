@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-numeric-q001",
+      "type": "single-choice",
+      "question": "Метод трапеций с n=1 для ∫ₐᵇ f(x)dx дает:",
+      "options": [
+        "(b-a)(f(a)+f(b))/2",
+        "(b-a)f(a)",
+        "(b-a)f(b)",
+        "(b-a)f((a+b)/2)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Одна трапеция: площадь = высота × среднее арифметическое оснований"
+    },
+    {
+      "id": "analysis-numeric-q002",
+      "type": "single-choice",
+      "question": "Для метода Симпсона n должно быть:",
+      "options": [
+        "Четным",
+        "Нечетным",
+        "Простым",
+        "Любым"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Метод Симпсона требует четного количества подинтервалов n"
+    },
+    {
+      "id": "analysis-numeric-q003",
+      "type": "single-choice",
+      "question": "Порядок точности метода Симпсона:",
+      "options": [
+        "O(h⁴)",
+        "O(h²)",
+        "O(h)",
+        "O(h³)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ошибка метода Симпсона пропорциональна h⁴, точнее метода трапеций O(h²)"
+    },
+    {
+      "id": "analysis-numeric-q004",
+      "type": "single-choice",
+      "question": "Формула метода трапеций:",
+      "options": [
+        "h[f₀/2 + f₁ + ... + fₙ₋₁ + fₙ/2]",
+        "h[f₀ + f₁ + ... + fₙ]",
+        "h[f₀ + fₙ]/2",
+        "h(f₀ + f₁ + ... + fₙ₋₁)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Краевые члены имеют коэффициент 1/2, внутренние - 1"
+    },
+    {
+      "id": "analysis-numeric-q005",
+      "type": "single-choice",
+      "question": "Шаг разбиения h при n интервалах на [a, b]:",
+      "options": [
+        "(b-a)/n",
+        "(b-a)·n",
+        "(a-b)/n",
+        "n/(b-a)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "h = (b-a)/n - длина интервала деленная на количество частей"
+    }
+  ]
+}

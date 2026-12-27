@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "kantor-analysis-numeric",
+      "title": "Численное интегрирование",
+      "author": "Иван Кантор",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-numeric-1",
+      "description": "Трапеции, Симпсон, оценка ошибки (14:20)."
+    },
+    {
+      "id": "trushin-analysis-numeric",
+      "title": "Численное интегрирование | матан #053",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-numeric-2",
+      "description": "Методы приближенного вычисления интегралов (11:10)."
+    },
+    {
+      "id": "pymathru-numeric",
+      "title": "Трапеции и Симпсон",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-numeric-3",
+      "description": "Сравнение методов, примеры (8:40)."
+    }
+  ]
+}

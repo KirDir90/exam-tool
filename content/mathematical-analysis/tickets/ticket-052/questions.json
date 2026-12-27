@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-improper2-q001",
+      "type": "single-choice",
+      "question": "Интеграл ∫₀¹ dx/x^p сходится при:",
+      "options": [
+        "p < 1",
+        "p > 1",
+        "p = 1",
+        "всех p"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Для второго рода критерий обратный: сходится при p < 1"
+    },
+    {
+      "id": "analysis-improper2-q002",
+      "type": "single-choice",
+      "question": "∫₀¹ dx/√x = ?",
+      "options": [
+        "2",
+        "1",
+        "∞",
+        "0.5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "∫₀¹ x⁻¹/²dx = [2√x]₀¹ = 2, сходится (p=1/2 < 1)"
+    },
+    {
+      "id": "analysis-improper2-q003",
+      "type": "single-choice",
+      "question": "∫₀¹ dx/x = ?",
+      "options": [
+        "Расходится (∞)",
+        "1",
+        "0",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "∫₀¹ dx/x = lim(-ln ε) = ∞, расходится (p=1)"
+    },
+    {
+      "id": "analysis-improper2-q004",
+      "type": "single-choice",
+      "question": "Что делать при разрыве внутри интервала [a, b]:",
+      "options": [
+        "Разделить интеграл на две части",
+        "Игнорировать разрыв",
+        "Взять модуль функции",
+        "Пропустить точку разрыва"
+      ],
+      "correctAnswer": 0,
+      "explanation": "При разрыве внутри интервала интеграл представляется как сумма двух improper integrals"
+    },
+    {
+      "id": "analysis-improper2-q005",
+      "type": "single-choice",
+      "question": "Неправильный интеграл второго рода - это интеграл с:",
+      "options": [
+        "Рарывом функции на интервале",
+        "Бесконечным пределом интегрирования",
+        "Бесконечным значением функции",
+        "Отсутствием предела"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Второй род - разрыв integrand на конечном интервале"
+    }
+  ]
+}

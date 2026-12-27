@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "kantor-analysis-rolle",
+      "title": "Теорема Ролля и Лагранжа",
+      "author": "Иван Кантор",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VkqwG5Y7g3A",
+      "description": "Объяснение теорем Ролля и Лагранжа с примерами (10:30)."
+    },
+    {
+      "id": "pitagora-analysis-rolle",
+      "title": "Теорема Ролля на пальцах",
+      "author": "Pitagor",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example2",
+      "description": "Визуализация теоремы Ролля (8:45)."
+    },
+    {
+      "id": "matusevich-analysis",
+      "title": "Формула Лагранжа и её применение",
+      "author": "Александр Матюшевич",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example3",
+      "description": "Детальный разбор формулы Лагранжа (12:15)."
+    }
+  ]
+}

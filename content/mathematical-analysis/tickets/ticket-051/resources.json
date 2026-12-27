@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-improper1",
+      "title": "Неправильные интегралы первого рода",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-improper1-1",
+      "description": "Бесконечные пределы, критерии сходимости (13:30)."
+    },
+    {
+      "id": "trushin-analysis-improper1",
+      "title": "Интеграл до бесконечности | матан #051",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-improper1-2",
+      "description": "∫₁^∞ dx/x^p, сходимость и расхождение (10:45)."
+    },
+    {
+      "id": "pymathru-improper1",
+      "title": "Несобственные интегралы первого вида",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-improper1-3",
+      "description": "Определение, примеры, задачи (8:30)."
+    }
+  ]
+}

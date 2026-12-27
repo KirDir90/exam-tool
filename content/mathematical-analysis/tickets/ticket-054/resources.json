@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-taylor",
+      "title": "Ряды Тейлора и Маклорена",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-taylor-1",
+      "description": "Разложения функций, основные примеры (15:30)."
+    },
+    {
+      "id": "trushin-analysis-taylor",
+      "title": "Тейлор и Маклорен | матан #054",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-taylor-2",
+      "description": "e^x, sin x, cos x, ln(1+x), задачи (12:05)."
+    },
+    {
+      "id": "pymathru-taylor",
+      "title": "Степенные разложения функций",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-taylor-3",
+      "description": "Ряд Маклорена и его применение (9:15)."
+    }
+  ]
+}

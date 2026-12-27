@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "kantor-analysis-lhopital",
+      "title": "Правило Л'Опиталя и теорема Коши",
+      "author": "Иван Кантор",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-lhopital-1",
+      "description": "Разбор неопределенностей и правила Л'Опиталя (11:20)."
+    },
+    {
+      "id": "trushin-analysis-lhopital",
+      "title": "Л'Опиталь и неопределенности",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-lhopital-2",
+      "description": "0/0 и ∞/∞, примеры решения (9:45)."
+    },
+    {
+      "id": "pymathru-lhopital",
+      "title": "Теорема Коши на примерах",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-lhopital-3",
+      "description": "Теорема Коши и её применение (7:30)."
+    }
+  ]
+}

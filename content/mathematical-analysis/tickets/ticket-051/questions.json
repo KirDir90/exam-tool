@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-improper1-q001",
+      "type": "single-choice",
+      "question": "Интеграл ∫₁^∞ dx/x^p сходится при:",
+      "options": [
+        "p > 1",
+        "p < 1",
+        "p = 1",
+        "всех p"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Сходится при p > 1, расходится при p ≤ 1"
+    },
+    {
+      "id": "analysis-improper1-q002",
+      "type": "single-choice",
+      "question": "∫₁^∞ dx/x² = ?",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "∫₁^∞ x⁻²dx = [-1/x]₁^∞ = 0 - (-1) = 1"
+    },
+    {
+      "id": "analysis-improper1-q003",
+      "type": "single-choice",
+      "question": "∫₁^∞ dx/x = ?",
+      "options": [
+        "Расходится (∞)",
+        "1",
+        "0",
+        "ln 2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "∫₁^∞ dx/x = lim ln b = ∞, гармонический интеграл расходится"
+    },
+    {
+      "id": "analysis-improper1-q004",
+      "type": "single-choice",
+      "question": "∫₀^∞ e⁻ˣdx = ?",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "-1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "∫₀^∞ e⁻ˣdx = [-e⁻ˣ]₀^∞ = 0 - (-1) = 1"
+    },
+    {
+      "id": "analysis-improper1-q005",
+      "type": "single-choice",
+      "question": "Что такое неправильный интеграл первого рода:",
+      "options": [
+        "Интеграл с бесконечным пределом",
+        "Интеграл с разрывом функции",
+        "Интеграл от бесконечной функции",
+        "Интеграл без предела"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Первый род = бесконечный интервал интегрирования"
+    }
+  ]
+}

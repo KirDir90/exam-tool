@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-series-q001",
+      "type": "single-choice",
+      "question": "Необходимое условие сходимости ряда ∑aₙ:",
+      "options": [
+        "aₙ → 0",
+        "aₙ → 1",
+        "aₙ → ∞",
+        "aₙ = constantes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Если ряд сходится, то aₙ → 0, но обратное не верно (гармонический ряд)"
+    },
+    {
+      "id": "analysis-series-q002",
+      "type": "single-choice",
+      "question": "Гармонический ряд ∑1/n:",
+      "options": [
+        "Расходится",
+        "Сходится к 1",
+        "Сходится к ln 2",
+        "Сходится к π²/6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Гармонический ряд - классический пример расходящегося ряда при aₙ → 0"
+    },
+    {
+      "id": "analysis-series-q003",
+      "type": "single-choice",
+      "question": "Критерий Даламбер сходится при:",
+      "options": [
+        "lim|aₙ₊₁/aₙ| < 1",
+        "lim|aₙ₊₁/aₙ| > 1",
+        "lim|aₙ₊₁/aₙ| = 1",
+        "lim|aₙ₊₁/aₙ| = 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "При q < 1 ряд сходится абсолютно, при q > 1 - расходится"
+    },
+    {
+      "id": "analysis-series-q004",
+      "type": "single-choice",
+      "question": "Ряд ∑(-1)ⁿ⁺¹/n сходится:",
+      "options": [
+        "Условно",
+        "Абсолютно",
+        "Не сходится",
+        "Конечно"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ряд ∑(-1)ⁿ⁺¹/n сходится (по Лейбницу), но ∑1/n расходится, поэтому условно"
+    },
+    {
+      "id": "analysis-series-q005",
+      "type": "single-choice",
+      "question": "Критерий Коши (общий) формулируется через:",
+      "options": [
+        "Частичные суммы",
+        "Производные",
+        "Интегралы",
+        "Пределы функций"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Критерий Коши: для любого ε > 0 существует N, что сумма любых подряд идущих членов меньше ε"
+    }
+  ]
+}

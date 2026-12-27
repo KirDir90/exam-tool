@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "filatova-analysis-volume",
+      "title": "Объем тела вращения",
+      "author": "Мария Филатова",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-volume-1",
+      "description": "Объем при вращении вокруг Ox и Oy, примеры (12:40)."
+    },
+    {
+      "id": "trushin-analysis-volume",
+      "title": "Тела вращения | матан #049",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-volume-2",
+      "description": "Метод дисков и оболочек, примеры задач (10:15)."
+    },
+    {
+      "id": "pymathru-volume",
+      "title": "Объем через определенный интеграл",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-volume-3",
+      "description": "Шар, конус, цилиндр через интеграл (8:50)."
+    }
+  ]
+}

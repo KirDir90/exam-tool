@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "kantor-analysis-series",
+      "title": "Критерии сходимости рядов",
+      "author": "Иван Кантор",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-series-1",
+      "description": "Коши, Даламбер, Дирихле, абсолютная сходимость (16:40)."
+    },
+    {
+      "id": "trushin-analysis-series",
+      "title": "Сходимость числовых рядов | матан #055",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-series-2",
+      "description": "Критерии сходимости, примеры, задачи (13:25)."
+    },
+    {
+      "id": "pymathru-series",
+      "title": "Числовые ряды и их сходимость",
+      "author": "pymathru",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=example-series-3",
+      "description": "Основные критерии, гармонический ряд (10:30)."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "analysis-lhopital-q001",
+      "type": "single-choice",
+      "question": "Какое условие необходимо для применения теоремы Коши?",
+      "options": [
+        "g'(x) ≠ 0 на (a,b)",
+        "f'(x) = 0 на (a,b)",
+        "f(a) = g(a) = 0",
+        "g(b) = g(a)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Теорема Коши требует g'(x) ≠ 0 на интервале (a,b)"
+    },
+    {
+      "id": "analysis-lhopital-q002",
+      "type": "single-choice",
+      "question": "Правило Л'Опиталя для вида 0/0 утверждает, что",
+      "options": [
+        "lim f/g = lim f'/g'",
+        "lim f/g = lim g'/f'",
+        "lim f/g = 0",
+        "lim f/g = 1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Правило Л'Опиталя: lim f(x)/g(x) = lim f'(x)/g'(x)"
+    },
+    {
+      "id": "analysis-lhopital-q003",
+      "type": "single-choice",
+      "question": "lim_{x→0} sin(x)/x = ?",
+      "options": [
+        "1",
+        "0",
+        "∞",
+        "не существует"
+      ],
+      "correctAnswer": 0,
+      "explanation": "По Л'Опиталю: lim sin(x)/x = lim cos(x)/1 = 1"
+    },
+    {
+      "id": "analysis-lhopital-q004",
+      "type": "single-choice",
+      "question": "Какую неопределенность можно привести к виду 0/0 или ∞/∞?",
+      "options": [
+        "∞ - ∞",
+        "5/2",
+        "0/5",
+        "1/0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Неопределенность ∞ - ∞ приводится к дроби"
+    },
+    {
+      "id": "analysis-lhopital-q005",
+      "type": "single-choice",
+      "question": "lim_{x→∞} (x² + 1)/(2x² - 3) = ?",
+      "options": [
+        "1/2",
+        "0",
+        "1",
+        "∞"
+      ],
+      "correctAnswer": 0,
+      "explanation": "lim = 1/2"
+    }
+  ]
+}
