@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "khiryanov-pointers-address-arith",
+      "title": "Адреса и указатели в Си. Адресная арифметика",
+      "author": "Тимофей Хирьянов",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=nIY1fBkGQq4",
+      "description": "Адреса, указатели и адресная арифметика в языке C (27:47)."
+    },
+    {
+      "id": "selfedu-c-pointers",
+      "title": "#26. Указатели. Проще простого | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=LORkeB_5MGM",
+      "description": "Понятие указателя, операции взятия адреса и разыменования (18:48)."
+    },
+    {
+      "id": "itishnik-c-random",
+      "title": "Язык Си: генерация случайных чисел и модуль",
+      "author": "Айтишник",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=rdfsnSlP56E",
+      "description": "Функции rand и srand, задание зерна и диапазона случайных чисел (19:15)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "khiryanov-integer-overflow",
+      "title": "Переполнение и ошибки при работе с целыми типами в Си",
+      "author": "Тимофей Хирьянов",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=sKrIIWS2kaY",
+      "description": "Границы целочисленных типов и последствия переполнения в языке C (20:53)."
+    },
+    {
+      "id": "lightcode-ieee754-intro",
+      "title": "Учебный курс по IEEE-754. S01E01. Введение",
+      "author": "Светлый код",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=CHP5FAb_XPc",
+      "description": "Формат IEEE 754: знак, экспонента, мантисса, одинарная и двойная точность (21:48)."
+    },
+    {
+      "id": "itishnik-c-types-overflow",
+      "title": "Язык Си: типы данных и переполнения",
+      "author": "Айтишник",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=u_EqRdzYPgs",
+      "description": "Типы данных языка C, их границы и демонстрация переполнения (43:04)."
+    }
+  ]
+}

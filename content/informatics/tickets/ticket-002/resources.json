@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "selfedu-c-if-else",
+      "title": "#14. Условный оператор if. Конструкция if-else | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=7VZQbuCYPn8",
+      "description": "Условный оператор if и конструкция if-else в языке C (16:06)."
+    },
+    {
+      "id": "selfedu-c-for-loop",
+      "title": "#23. Оператор цикла for | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Uq0VSGpqdDA",
+      "description": "Оператор цикла for, секции заголовка и примеры использования (16:14)."
+    },
+    {
+      "id": "chaika-c-branching",
+      "title": "C For Juniors: Операторы ветвления. If-else, switch",
+      "author": "Konstantin Chaika",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=2Vkl6sjIf5k",
+      "description": "Операторы ветвления в C: if-else и switch, сравнение подходов (8:54)."
+    }
+  ]
+}

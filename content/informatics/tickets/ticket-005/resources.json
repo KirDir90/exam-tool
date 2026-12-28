@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "khiryanov-c-functions",
+      "title": "Функции в языке Си",
+      "author": "Тимофей Хирьянов",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=TX0-gdBrhW8",
+      "description": "Понятие функции, параметры, возврат значений, структура программы (27:17)."
+    },
+    {
+      "id": "selfedu-c-pointer-params",
+      "title": "#43. Указатели как параметры. Передача массивов в функции | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=D3K70nL1K_E",
+      "description": "Указатели как параметры функций, передача массивов (19:19)."
+    },
+    {
+      "id": "chaika-c-arg-passing",
+      "title": "C For Juniors: Способы передачи аргументов в функцию («по значению» и «по ссылке»)",
+      "author": "Konstantin Chaika",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=W70A57y6Q5k",
+      "description": "Сравнение передачи аргументов по значению и по адресу (12:30)."
+    }
+  ]
+}

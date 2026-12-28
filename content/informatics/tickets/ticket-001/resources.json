@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "selfedu-c-variable-types",
+      "title": "#5. Переменные и их базовые типы. Модификаторы unsigned и signed | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=tSOksGcGJCI",
+      "description": "Переменные языка C, базовые типы данных и модификаторы знака (19:56)."
+    },
+    {
+      "id": "engineerspock-compilers-vs-interpreters",
+      "title": "Ликбез #2. Как работают трансляторы: компилятор vs интерпретатор",
+      "author": "EngineerSpock",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=NuRbrPU56co",
+      "description": "Разница между компилятором и интерпретатором, наглядные примеры работы (14:55)."
+    },
+    {
+      "id": "fpmi-kiss-dry-principles",
+      "title": "Технологии программирования 2. Основные принципы: SOLID, YAGNI, KISS, DRY",
+      "author": "Лекторий ФПМИ",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=9Nox8NzL2Qc",
+      "description": "Лекция об основных принципах разработки ПО, включая KISS и DRY (1:16:14)."
+    }
+  ]
+}
