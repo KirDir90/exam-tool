@@ -15,8 +15,8 @@
 | $\cos x$ | $-\sin x$ | |
 | $\operatorname{tg} x$ | $\frac{1}{\cos^2 x} = \sec^2 x$ | $\cos x \ne 0$ |
 | $\operatorname{ctg} x$ | $-\frac{1}{\sin^2 x} = -\csc^2 x$ | $\sin x \ne 0$ |
-| $\arcsin x$ | $\frac{1}{\sqrt{1 - x^2}}$ | $|x| < 1$ |
-| $\arccos x$ | $-\frac{1}{\sqrt{1 - x^2}}$ | $|x| < 1$ |
+| $\arcsin x$ | $\frac{1}{\sqrt{1 - x^2}}$ | $\lvert x\rvert < 1$ |
+| $\arccos x$ | $-\frac{1}{\sqrt{1 - x^2}}$ | $\lvert x\rvert < 1$ |
 | $\operatorname{arctg} x$ | $\frac{1}{1 + x^2}$ | |
 
 ## 2. Арифметические правила дифференцирования
@@ -26,7 +26,7 @@
 1. **Производная константы:** $(C)' = 0$.
 2. **Правило суммы:** $(u + v)' = u' + v'$.
 3. **Правило разности:** $(u - v)' = u' - v'$.
-4. **Правило произведения (Либница):**
+4. **Правило произведения (Лейбница):**
    $$
    (u \cdot v)' = u' \cdot v + u \cdot v'.
    $$
