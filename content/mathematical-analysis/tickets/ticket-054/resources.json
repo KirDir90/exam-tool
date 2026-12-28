@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-taylor",
-      "title": "Ряды Тейлора и Маклорена",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-taylor-1",
-      "description": "Разложения функций, основные примеры (15:30)."
-    },
-    {
-      "id": "trushin-analysis-taylor",
-      "title": "Тейлор и Маклорен | матан #054",
+      "id": "trushin-matan-038-taylor",
+      "title": "Формула Тейлора | матан #038",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-taylor-2",
-      "description": "e^x, sin x, cos x, ln(1+x), задачи (12:05)."
+      "url": "https://www.youtube.com/watch?v=KlGw2t8t3aA",
+      "description": "Формула Тейлора с остаточным членом: разложение функций, связь с рядом Маклорена (38:36)."
     },
     {
-      "id": "pymathru-taylor",
-      "title": "Степенные разложения функций",
-      "author": "pymathru",
+      "id": "3b1b-taylor-series",
+      "title": "[Calculus | глава 11] Ряд Тейлора",
+      "author": "3Blue1Brown (перевод Sciberia)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-taylor-3",
-      "description": "Ряд Маклорена и его применение (9:15)."
+      "url": "https://www.youtube.com/watch?v=HJwxT9icYEk",
+      "description": "Наглядная визуализация рядов Тейлора и Маклорена: приближение функций многочленами (21:55)."
+    },
+    {
+      "id": "eliseeva-10-taylor-maclaurin",
+      "title": "10. Ряд Тейлора. Ряд Маклорена",
+      "author": "N Eliseeva",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=1X8m_IFAauY",
+      "description": "Разложение функций в ряд Тейлора и Маклорена: схема, эталонные разложения e^x, sin x, cos x (9:07)."
     }
   ]
 }

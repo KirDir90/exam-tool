@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-elementary-functions",
-      "title": "18. Элементарные функции. Непрерывность элементарных функций",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=BTtVxpKooi4",
-      "description": "Разбор элементарных функций и их непрерывности (10:15)."
-    },
-    {
-      "id": "trushin-analysis-elementary-functions",
-      "title": "Элементарные функции | матан #024",
+      "id": "trushin-matan-019-continuity",
+      "title": "Непрерывность функции в точке. Непрерывность многочленов | матан #019",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=tU810Qs5Jxs",
-      "description": "Элементарные функции, области определения, непрерывность (11:20)."
+      "url": "https://www.youtube.com/watch?v=nXUEw07DWkw",
+      "description": "Непрерывность в точке, арифметические операции над непрерывными функциями, непрерывность многочленов — основа непрерывности элементарных функций (15:45)."
     },
     {
-      "id": "pymathru-elementary-functions",
-      "title": "Элементарные функции и их свойства",
-      "author": "pymathru",
+      "id": "trushin-matan-020-composite",
+      "title": "Предел сложной функции. Непрерывность сложной функции | матан #020",
+      "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=snEOOwWJ4ek",
-      "description": "Элементарные функции: определение, примеры, области определения (7:50)."
+      "url": "https://www.youtube.com/watch?v=o44ojhf7FoU",
+      "description": "Теорема о непрерывности сложной функции — ключевой шаг в доказательстве непрерывности всех элементарных функций (20:52)."
+    },
+    {
+      "id": "trushin-matan-027-log-power",
+      "title": "Логарифмическая и степенная функции | матан #027",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=eUyx77r-Des",
+      "description": "Разбор основных элементарных функций — логарифмической и степенной: определения, свойства и непрерывность (21:40)."
     }
   ]
 }

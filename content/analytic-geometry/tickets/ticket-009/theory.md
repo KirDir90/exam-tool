@@ -94,6 +94,6 @@ $$
 
 ## 8. Сводка формул
 
-- $(\vec a, \vec b, \vec c) = ([\vec a,\vec b], \vec c)$; $V_{пар} = |(\vec a,\vec b,\vec c)|$; $V_{пир} = \frac16|(\vec a,\vec b,\vec c)|$.
+- $(\vec a, \vec b, \vec c) = ([\vec a,\vec b], \vec c)$; $V_{\text{пар}} = |(\vec a,\vec b,\vec c)|$; $V_{\text{пир}} = \frac16|(\vec a,\vec b,\vec c)|$.
 - $(\vec a,\vec b,\vec c) = (\vec b,\vec c,\vec a) = (\vec c,\vec a,\vec b)$; $(\vec a,\vec c,\vec b) = -(\vec a,\vec b,\vec c)$.
 - $(\vec a,\vec b,\vec c) = \det$ из координат; компланарность $\iff$ определитель равен нулю.

@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-area",
-      "title": "Площадь фигуры через определенный интеграл",
-      "author": "Мария Филатова",
+      "id": "kuts-definite-integrals-3-area",
+      "title": "Определенные интегралы, часть 3. Площадь фигуры",
+      "author": "Сергей Куц («Математика без Ху%!ни»)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-area-1",
-      "description": "Площадь под графиком и между графиками, примеры (11:50)."
+      "url": "https://www.youtube.com/watch?v=iUVy_ntIiNg",
+      "description": "Вычисление площади плоской фигуры через определённый интеграл: типовые случаи расположения графиков (6:48)."
     },
     {
-      "id": "trushin-analysis-area",
-      "title": "Площадь через интеграл | матан #046",
-      "author": "Борис Трушин",
+      "id": "kiselev-56-curved-trapezoid",
+      "title": "§56 Площадь криволинейной трапеции и интеграл",
+      "author": "Вадим Киселёв",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-area-2",
-      "description": "Определение, формулы, типичные ошибки (10:30)."
+      "url": "https://www.youtube.com/watch?v=VkfRtVJD95o",
+      "description": "Площадь криволинейной трапеции: вывод через интегральные суммы и вычисление по определённому интегралу (32:12)."
     },
     {
-      "id": "pymathru-area",
-      "title": "Геометрический смысл определенного интеграла",
-      "author": "pymathru",
+      "id": "ponyatnaya-math-area-practice",
+      "title": "Площадь криволинейной трапеции, ограниченной линиями. Практика",
+      "author": "Понятная математика",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-area-3",
-      "description": "Площадь криволинейной трапеции (8:20)."
+      "url": "https://www.youtube.com/watch?v=L0pnBDtxqX0",
+      "description": "Практика: вычисление площадей фигур, ограниченных графиками, через определённый интеграл (47:14)."
     }
   ]
 }

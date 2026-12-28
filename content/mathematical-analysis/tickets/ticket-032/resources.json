@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-inverse-function",
-      "title": "17. Обратные функции. Теорема о существовании обратной функции",
+      "id": "filatova-22-inverse-continuity",
+      "title": "22. Непрерывность обратной функции",
       "author": "Мария Филатова",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
-      "description": "Разбор обратных функций и теоремы о существовании обратной функции (9:30)."
+      "url": "https://www.youtube.com/watch?v=Nf8QLuB4-lg",
+      "description": "Теорема о непрерывности обратной функции: когда у непрерывной строго монотонной функции существует непрерывная обратная (19:54)."
     },
     {
-      "id": "trushin-analysis-inverse-functions",
-      "title": "Обратные функции. Теорема о существовании обратной функции | матан #023",
+      "id": "trushin-matan-024-inverse",
+      "title": "Обратная функция | матан #024",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=bxWKR-FogBw",
-      "description": "Обратные функции, условия существования, примеры, графики (12:15)."
+      "url": "https://www.youtube.com/watch?v=LQZa7vPkqqc",
+      "description": "Обратная функция: определение, условие существования, монотонность и непрерывность обратной функции (21:58)."
     },
     {
-      "id": "aleksandrov-analysis-inverse-functions",
-      "title": "Обратные функции. Предел и непрерывность. Часть 36",
-      "author": "Андрей Александров",
+      "id": "fpmi-intro-analysis-12-inverse",
+      "title": "Введение в математический анализ 12. Теорема об обратной функции",
+      "author": "Лекторий ФПМИ (МФТИ)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
-      "description": "Часть 36 цикла «Предел и непрерывность»: обратные функции и их свойства (18:40)."
+      "url": "https://www.youtube.com/watch?v=0e5BXNy_rKs",
+      "description": "Лекция МФТИ: строгая формулировка и доказательство теоремы о существовании и непрерывности обратной функции (1:18:36)."
     }
   ]
 }

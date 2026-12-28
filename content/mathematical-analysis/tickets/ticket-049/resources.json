@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-volume",
-      "title": "Объем тела вращения",
-      "author": "Мария Филатова",
+      "id": "pravdin-23-volumes-improper",
+      "title": "Объём тел вращения. Несобственные интегралы | 23",
+      "author": "Константин Правдин (ИТМО)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-volume-1",
-      "description": "Объем при вращении вокруг Ox и Oy, примеры (12:40)."
+      "url": "https://www.youtube.com/watch?v=lQw3EpD0ODY",
+      "description": "Лекция ИТМО: вычисление объёмов тел вращения через определённый интеграл (и несобственные интегралы) (1:22:54)."
     },
     {
-      "id": "trushin-analysis-volume",
-      "title": "Тела вращения | матан #049",
-      "author": "Борис Трушин",
+      "id": "eliseeva-volume-derivation",
+      "title": "Объем тела вращения: вывод формулы. Объем эллипсоида через интеграл",
+      "author": "N Eliseeva",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-volume-2",
-      "description": "Метод дисков и оболочек, примеры задач (10:15)."
+      "url": "https://www.youtube.com/watch?v=Ic0vW9JOP-I",
+      "description": "Вывод формулы объёма тела вращения через определённый интеграл, пример вычисления объёма эллипсоида (10:42)."
     },
     {
-      "id": "pymathru-volume",
-      "title": "Объем через определенный интеграл",
+      "id": "pymathru-volume-rotation",
+      "title": "Объём тела вращения. Одномерный интеграл",
       "author": "pymathru",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-volume-3",
-      "description": "Шар, конус, цилиндр через интеграл (8:50)."
+      "url": "https://www.youtube.com/watch?v=TI6ZxqRgJjk",
+      "description": "Схема вычисления объёма тела вращения вокруг оси через определённый интеграл, примеры (9:20)."
     }
   ]
 }

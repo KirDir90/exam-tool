@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-indefinite-integral",
-      "title": "28. Неопределенный интеграл. Таблица интегралов",
-      "author": "Мария Филатова",
+      "id": "kuts-integrals-1-primitive",
+      "title": "Интегралы, часть 1. Первообразная. Дифференцирование и интегрирование",
+      "author": "Сергей Куц («Математика без Ху%!ни»)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=BTtVxpKooi4",
-      "description": "Разбор неопределенного интеграла и таблицы интегралов (10:15)."
+      "url": "https://www.youtube.com/watch?v=ysGdt9ZLiQQ",
+      "description": "Понятие первообразной: определение, связь с дифференцированием, неоднозначность первообразной (6:53)."
     },
     {
-      "id": "trushin-analysis-indefinite-integral",
-      "title": "Неопределенный интеграл | матан #034",
-      "author": "Борис Трушин",
+      "id": "davinci-17-indefinite-integral",
+      "title": "Математический анализ, 17 урок. Первообразная и неопределенный интеграл",
+      "author": "Видеокурсы DA VINCI",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=tU810Qs5Jxs",
-      "description": "Определение, свойства, таблица интегралов, примеры (12:05)."
+      "url": "https://www.youtube.com/watch?v=MA_PfX0HIu0",
+      "description": "Определение неопределённого интеграла, его свойства и таблица основных интегралов (18:55)."
     },
     {
-      "id": "pymathru-indefinite-integral",
-      "title": "Неопределенный интеграл и первообразная",
-      "author": "pymathru",
+      "id": "polovinkina-primitive-from-scratch",
+      "title": "Неопределенный интеграл. Первообразная с нуля",
+      "author": "Ульяна Половинкина",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=snEOOwWJ4ek",
-      "description": "Первообразные, неопределенный интеграл, свойства (7:30)."
+      "url": "https://www.youtube.com/watch?v=lrSOdveCQls",
+      "description": "Первообразная, свойства линейности неопределённого интеграла, таблица и непосредственное интегрирование (22:53)."
     }
   ]
 }

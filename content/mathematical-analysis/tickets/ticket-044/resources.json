@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-integration-methods",
-      "title": "29. Методы интегрирования. Подстановка и по частям",
-      "author": "Мария Филатова",
+      "id": "kosukhin-matan-seminar-2-substitution",
+      "title": "Математический анализ. Часть 2. Семинары — 2. Неопределенный интеграл: замена переменной",
+      "author": "О. Н. Косухин (Teach-in, МГУ)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=eRcAGFvDftI",
-      "description": "Разбор метода подстановки и интегрирования по частям (13:40)."
+      "url": "https://www.youtube.com/watch?v=JjLvoj_r5SY",
+      "description": "Семинар МГУ (Teach-in): метод замены переменной в неопределённом интеграле с разбором задач (1:12:58)."
     },
     {
-      "id": "trushin-analysis-integration-methods",
-      "title": "Методы интегрирования | матан #035",
-      "author": "Борис Трушин",
+      "id": "kuts-integrals-3-substitution",
+      "title": "Интегралы, часть 3. Замена переменной",
+      "author": "Сергей Куц («Математика без Ху%!ни»)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=Y2grttuQMgQ",
-      "description": "Подстановка, интегрирование по частям, правило LIATE, примеры (14:25)."
+      "url": "https://www.youtube.com/watch?v=mz3HY6Bl6Ys",
+      "description": "Метод подстановки (замены переменной): когда работает и как не потерять дифференциал (6:47)."
     },
     {
-      "id": "aleksandrov-analysis-integration-methods",
-      "title": "Методы интегрирования. Часть 43",
-      "author": "Андрей Александров",
+      "id": "kuts-integrals-4-by-parts",
+      "title": "Интегралы, часть 4. Интегрирование по частям",
+      "author": "Сергей Куц («Математика без Ху%!ни»)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
-      "description": "Часть 43 цикла «Интегрирование»: подстановка и по частям (15:05)."
+      "url": "https://www.youtube.com/watch?v=MJ2zZOfpQeo",
+      "description": "Формула интегрирования по частям: вывод, типичные классы интегралов и приёмы возврата (8:35)."
     }
   ]
 }

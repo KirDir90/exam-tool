@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "kantor-analysis-arc",
-      "title": "Длина дуги кривой",
-      "author": "Иван Кантор",
+      "id": "eliseeva-arc-length-derivation",
+      "title": "Длина дуги кривой: вывод формулы. Дифференциал дуги",
+      "author": "N Eliseeva",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-arc-1",
-      "description": "Формула длины дуги, параметрические и полярные кривые (11:10)."
+      "url": "https://www.youtube.com/watch?v=nF_ZPIZ7gMc",
+      "description": "Вывод формулы длины дуги через определённый интеграл: дифференциал дуги, явное и параметрическое задание (21:45)."
     },
     {
-      "id": "trushin-analysis-arc",
-      "title": "Длина дуги | матан #050",
-      "author": "Борис Трушин",
+      "id": "grigoriev-arc-length",
+      "title": "Вычисление длины дуги",
+      "author": "Юрий Григорьев",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-arc-2",
-      "description": "Примеры вычисления длины дуги (9:20)."
+      "url": "https://www.youtube.com/watch?v=uADxC-lNKhk",
+      "description": "Полная лекция о вычислении длины дуги кривой: в декартовых, параметрических и полярных координатах (1:09:02)."
     },
     {
-      "id": "pymathru-arc",
-      "title": "Длина кривой через интеграл",
-      "author": "pymathru",
+      "id": "bezbotvy-arc-length",
+      "title": "Нахождение длины дуги кривой",
+      "author": "bezbotvy",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-arc-3",
-      "description": "Формула длины дуги и задачи (7:45)."
+      "url": "https://www.youtube.com/watch?v=AtJxkg4Bo9c",
+      "description": "Краткая схема вычисления длины дуги по формуле с примером (2:21)."
     }
   ]
 }

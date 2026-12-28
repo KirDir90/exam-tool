@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-asymptotes",
-      "title": "26. Асимптоты графика функции",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=bxWevkzxmrY",
-      "description": "Разбор вертикальных, горизонтальных и наклонных асимптот (9:50)."
-    },
-    {
-      "id": "trushin-analysis-asymptotes",
-      "title": "Асимптоты графика функции | матан #032",
+      "id": "trushin-spoiler-asymptote",
+      "title": "Асимптота, которая смогла | В интернете опять кто-то неправ #006",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=bxWKR-FogBw",
-      "description": "Поиск асимптот, примеры решения (11:30)."
+      "url": "https://www.youtube.com/watch?v=1FF4bCOzWWg",
+      "description": "Наглядный разбор понятия асимптоты: что значит «прямая асимптотически приближает кривую» (21:18)."
     },
     {
-      "id": "aleksandrov-analysis-asymptotes",
-      "title": "Асимптоты. Часть 41",
-      "author": "Андрей Александров",
+      "id": "davinci-15-asymptotes",
+      "title": "Математический анализ, 15 урок. Асимптоты",
+      "author": "Видеокурсы DA VINCI",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=o44ojhf7FoU",
-      "description": "Часть 41 цикла «Производная и её применение»: асимптоты (10:40)."
+      "url": "https://www.youtube.com/watch?v=ZnWCavkRJdI",
+      "description": "Вертикальные, горизонтальные и наклонные асимптоты: как находить их через пределы (7:42)."
+    },
+    {
+      "id": "kuts-asymptotes-graph",
+      "title": "Нахождение асимптот, построение графика функции",
+      "author": "Сергей Куц («Математика без Ху%!ни»)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=YNc8TVNd9YI",
+      "description": "Практическое нахождение вертикальных и наклонных асимптот при построении графика (7:17)."
     }
   ]
 }

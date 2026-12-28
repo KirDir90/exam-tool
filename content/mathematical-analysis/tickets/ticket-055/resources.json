@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "kantor-analysis-series",
-      "title": "Критерии сходимости рядов",
-      "author": "Иван Кантор",
+      "id": "mipt-skubachevsky-series",
+      "title": "Числовые ряды (Скубачевский А. А.)",
+      "author": "Кафедра высшей математики МФТИ",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-series-1",
-      "description": "Коши, Даламбер, Дирихле, абсолютная сходимость (16:40)."
+      "url": "https://www.youtube.com/watch?v=tPUZOpvESt0",
+      "description": "Лекция МФТИ: сходимость числовых рядов, необходимый признак, признаки сравнения, Даламбера и Коши (1:02:09)."
     },
     {
-      "id": "trushin-analysis-series",
-      "title": "Сходимость числовых рядов | матан #055",
-      "author": "Борис Трушин",
+      "id": "fpmi-series-15-positive-terms",
+      "title": "Многомерный анализ, интегралы и ряды 15. Сходимость рядов с неотрицательными членами",
+      "author": "Лекторий ФПМИ (МФТИ)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-series-2",
-      "description": "Критерии сходимости, примеры, задачи (13:25)."
+      "url": "https://www.youtube.com/watch?v=qdWlDHAatHk",
+      "description": "Лекция МФТИ: признаки сходимости рядов с неотрицательными членами — сравнения, интегральный признак Коши (1:22:43)."
     },
     {
-      "id": "pymathru-series",
-      "title": "Числовые ряды и их сходимость",
-      "author": "pymathru",
+      "id": "mipt-seminar-10-series",
+      "title": "Семинар 10. Числовые ряды",
+      "author": "Кафедра высшей математики МФТИ",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-series-3",
-      "description": "Основные критерии, гармонический ряд (10:30)."
+      "url": "https://www.youtube.com/watch?v=9rapo2IbauU",
+      "description": "Семинар МФТИ: решение задач на исследование сходимости рядов по различным признакам (1:34:13)."
     }
   ]
 }

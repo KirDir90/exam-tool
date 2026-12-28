@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-lhospital",
-      "title": "23. Формула Коши и правило Л'Опиталя",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=BTtVxpKooi4",
-      "description": "Разбор формулы Коши и правила Л'Опиталя для неопределенностей (11:10)."
-    },
-    {
-      "id": "trushin-analysis-lhospital",
-      "title": "Правило Л'Опиталя и формула Коши | матан #029",
+      "id": "trushin-matan-040-lhopital",
+      "title": "Правило Лопиталя | матан #040",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=tU810Qs5Jxs",
-      "description": "Неопределенности 0/0 и ∞/∞, правило Л'Опиталя, примеры (10:50)."
+      "url": "https://www.youtube.com/watch?v=k-GRSf_8u3Y",
+      "description": "Правило Лопиталя для раскрытия неопределённостей 0/0 и ∞/∞, связь с теоремой Коши, типичные ошибки (36:59)."
     },
     {
-      "id": "pymathru-lhospital",
-      "title": "Правило Л'Опиталя. Разбор неопределенностей",
-      "author": "pymathru",
+      "id": "fomenko-matan-18-cauchy-lhopital",
+      "title": "Математический анализ. Часть 1 — 18. Теорема Коши. Правила Лопиталя. Формула Тейлора",
+      "author": "Т. Н. Фоменко (Teach-in, МГУ)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=snEOOwWJ4ek",
-      "description": "Разбор неопределенностей через правило Л'Опиталя (8:40)."
+      "url": "https://www.youtube.com/watch?v=RZ4O1Qhq4xM",
+      "description": "Лекция МГУ (Teach-in): теорема Коши о среднем, правила Лопиталя для различных неопределённостей (1:27:46)."
+    },
+    {
+      "id": "trushin-matan-037-cauchy",
+      "title": "Теоремы о среднем. Теоремы Ролля, Лагранжа, Коши | матан #037",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=np09VlUmQDc",
+      "description": "Теорема Коши о среднем значении — основа доказательства правила Лопиталя (15:22)."
     }
   ]
 }

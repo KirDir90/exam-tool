@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-improper2",
-      "title": "Несобственные интегралы второго рода",
-      "author": "Мария Филатова",
+      "id": "eliseeva-24-improper-second-kind",
+      "title": "24. Несобственный интеграл 2 рода",
+      "author": "N Eliseeva",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-improper2-1",
-      "description": "Разрыв функции на интервале, критерий сходимости (12:15)."
+      "url": "https://www.youtube.com/watch?v=hDO7rBl2GA4",
+      "description": "Несобственные интегралы второго рода — от неограниченных функций: определение через односторонний предел (15:05)."
     },
     {
-      "id": "trushin-analysis-improper2",
-      "title": "Разрыв в интеграле | матан #052",
-      "author": "Борис Трушин",
+      "id": "lebedev-improper-second-kind",
+      "title": "Несобственный интеграл 2 рода",
+      "author": "Данил Лебедев",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-improper2-2",
-      "description": "∫₀¹ dx/x^p, примеры сходимости (9:55)."
+      "url": "https://www.youtube.com/watch?v=j54UShZYc_Q",
+      "description": "Разбор несобственного интеграла второго рода с особой точкой: определение и исследование сходимости (7:24)."
     },
     {
-      "id": "pymathru-improper2",
-      "title": "Несобственные интегралы второго вида",
-      "author": "pymathru",
+      "id": "oed-integrals-lecture",
+      "title": "Видео-лекция «Несобственные интегралы 1 и 2 рода»",
+      "author": "Алдына Ооржак",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-improper2-3",
-      "description": "Разрыв внутри интервала, задачи (7:20)."
+      "url": "https://www.youtube.com/watch?v=7IZPPoejH30",
+      "description": "Краткая лекция-обзор о несобственных интегралах обоих родов и сравнении подходов к их исследованию (5:20)."
     }
   ]
 }

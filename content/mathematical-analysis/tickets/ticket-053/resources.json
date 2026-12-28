@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "kantor-analysis-numeric",
-      "title": "Численное интегрирование",
-      "author": "Иван Кантор",
+      "id": "plusce-numerical-integration",
+      "title": "Как приближённо вычислить интеграл? Формула прямоугольников, трапеций и парабол (Симпсона)",
+      "author": "Плюс ЦЭ",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-numeric-1",
-      "description": "Трапеции, Симпсон, оценка ошибки (14:20)."
+      "url": "https://www.youtube.com/watch?v=7xZm_5K3eVM",
+      "description": "Численное интегрирование: формулы прямоугольников, трапеций и Симпсона — вывод и сравнение точности (15:03)."
     },
     {
-      "id": "trushin-analysis-numeric",
-      "title": "Численное интегрирование | матан #053",
-      "author": "Борис Трушин",
+      "id": "lebedev-trapezoid-method",
+      "title": "Метод трапеций при вычислении определенного интеграла",
+      "author": "Данил Лебедев",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-numeric-2",
-      "description": "Методы приближенного вычисления интегралов (11:10)."
+      "url": "https://www.youtube.com/watch?v=QBQ064iboME",
+      "description": "Метод трапеций: формула, геометрический смысл и оценка погрешности (10:31)."
     },
     {
-      "id": "pymathru-numeric",
-      "title": "Трапеции и Симпсон",
-      "author": "pymathru",
+      "id": "lebedev-simpson-formula",
+      "title": "Формула Симпсона",
+      "author": "Данил Лебедев",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-numeric-3",
-      "description": "Сравнение методов, примеры (8:40)."
+      "url": "https://www.youtube.com/watch?v=CPit8_2uedI",
+      "description": "Формула Симпсона (метод парабол): вывод и применение к приближенному вычислению интеграла (7:12)."
     }
   ]
 }

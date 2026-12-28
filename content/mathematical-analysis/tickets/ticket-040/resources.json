@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-convex-inflection",
-      "title": "25. Вторая производная. Выпуклость и точки перегиба",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=pxIvzCkfFWw",
-      "description": "Разбор второй производной, выпуклости и точек перегиба (10:30)."
-    },
-    {
-      "id": "trushin-analysis-convex-inflection",
-      "title": "Выпуклость и точки перегиба | матан #031",
+      "id": "trushin-matan-042-convexity",
+      "title": "Выпуклость и точки перегиба | матан #042",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=bxWevkzxmrY",
-      "description": "Вторая производная, признаки выпуклости, точки перегиба (9:45)."
+      "url": "https://www.youtube.com/watch?v=-TX_zS99Vgc",
+      "description": "Вторая производная: условия выпуклости и вогнутости, достаточное условие точки перегиба, типичные примеры (29:18)."
     },
     {
-      "id": "aleksandrov-analysis-convex-inflection",
-      "title": "Выпуклость и точки перегиба. Часть 40",
-      "author": "Андрей Александров",
+      "id": "pravdin-34-convexity-inflection",
+      "title": "Выпуклость функции и точки перегиба | Лекция 34-1",
+      "author": "Константин Правдин (ИТМО)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=o44ojhf7FoU",
-      "description": "Часть 40 цикла «Производная и её применение»: выпуклость и точки перегиба (12:20)."
+      "url": "https://www.youtube.com/watch?v=H6_SbMi6_hg",
+      "description": "Лекция ИТМО: выпуклость и вогнутость функции, точки перегиба и их связь со второй производной (38:26)."
+    },
+    {
+      "id": "trushin-matan-036-higher-derivatives",
+      "title": "Производные и дифференциалы высших порядков. Формула Лейбница | матан #036",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=gfa9NLmrtuw",
+      "description": "Производные высших порядков: определение и вычисление — база для исследования выпуклости (25:52)."
     }
   ]
 }

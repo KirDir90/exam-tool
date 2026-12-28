@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "kantor-analysis-rolle",
-      "title": "Теорема Ролля и Лагранжа",
-      "author": "Иван Кантор",
+      "id": "trushin-matan-037-mean-theorems-2",
+      "title": "Теоремы о среднем. Теоремы Ролля, Лагранжа, Коши | матан #037",
+      "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=VkqwG5Y7g3A",
-      "description": "Объяснение теорем Ролля и Лагранжа с примерами (10:30)."
+      "url": "https://www.youtube.com/watch?v=np09VlUmQDc",
+      "description": "Теоремы Ферма, Ролля, Лагранжа и Коши: формулировки, доказательства, геометрический смысл (15:22)."
     },
     {
-      "id": "pitagora-analysis-rolle",
-      "title": "Теорема Ролля на пальцах",
-      "author": "Pitagor",
+      "id": "shkolkovo-ferma-rolle-lagrange-2",
+      "title": "Высшая математика. Теорема Ферма, Ролля, Лагранжа, Коши",
+      "author": "Школково",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example2",
-      "description": "Визуализация теоремы Ролля (8:45)."
+      "url": "https://www.youtube.com/watch?v=CMuHFvkQBjE",
+      "description": "Все теоремы о среднем в одном разборе: от теоремы Ферма до теоремы Коши, с примерами применения (50:08)."
     },
     {
-      "id": "matusevich-analysis",
-      "title": "Формула Лагранжа и её применение",
-      "author": "Александр Матюшевич",
+      "id": "exponenty-rolle-proof",
+      "title": "Теорема Ролля / доказательство простыми словами",
+      "author": "Exponenty",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example3",
-      "description": "Детальный разбор формулы Лагранжа (12:15)."
+      "url": "https://www.youtube.com/watch?v=uCmjxDTgnRQ",
+      "description": "Доказательство теоремы Ролля с опорой на теоремы Вейерштрасса и Ферма — пошаговый разбор (14:47)."
     }
   ]
 }

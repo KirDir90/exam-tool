@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-monotone-extrema",
-      "title": "24. Монотонность и экстремумы функции через производную",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
-      "description": "Исследование функции на монотонность и экстремумы (12:00)."
-    },
-    {
-      "id": "trushin-analysis-monotone-extrema",
-      "title": "Экстремумы функции. Исследование по производной | матан #030",
+      "id": "trushin-matan-041-monotone-extrema",
+      "title": "Необходимые и достаточные условия монотонности и экстремумов функции | матан #041",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=bxWKR-FogBw",
-      "description": "Критерий экстремума, исследование функции, примеры (13:15)."
+      "url": "https://www.youtube.com/watch?v=IodqPbmO2eQ",
+      "description": "Связь производной с монотонностью, необходимое и достаточные условия экстремума, критерий по второй производной (20:43)."
     },
     {
-      "id": "aleksandrov-analysis-monotone-extrema",
-      "title": "Монотонность и экстремумы. Часть 39",
-      "author": "Андрей Александров",
+      "id": "pravdin-lecture-14-monotone-extrema-2",
+      "title": "§ 4.10 Монотонность и экстремумы функции | Лекция 14 (2023)",
+      "author": "Константин Правдин (ИТМО)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
-      "description": "Часть 39 цикла «Производная и её применение»: монотонность и экстремумы (15:10)."
+      "url": "https://www.youtube.com/watch?v=l6FFJb75oKM",
+      "description": "Лекция НОЦМ ИТМО: исследование функции на монотонность и экстремумы с помощью производной (1:09:19)."
+    },
+    {
+      "id": "trushin-sharifov-extremum",
+      "title": "Стрёмный экстремум | В интернете опять кто-то неправ #008",
+      "author": "Артур Шарифов и Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=UCSR6vv7_-8",
+      "description": "Разбор тонких вопросов теории экстремумов: односторонние и «нестрогие» экстремумы, контрпримеры (15:31)."
     }
   ]
 }

@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-improper1",
-      "title": "Несобственные интегралы первого рода",
-      "author": "Мария Филатова",
+      "id": "pravdin-23-improper-integrals",
+      "title": "Несобственные интегралы (в составе лекции 23: Объём тел вращения. Несобственные интегралы)",
+      "author": "Константин Правдин (ИТМО)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-improper1-1",
-      "description": "Бесконечные пределы, критерии сходимости (13:30)."
+      "url": "https://www.youtube.com/watch?v=lQw3EpD0ODY",
+      "description": "Лекция ИТМО: несобственные интегралы первого рода — определение, сходимость, признаки сходимости (1:22:54)."
     },
     {
-      "id": "trushin-analysis-improper1",
-      "title": "Интеграл до бесконечности | матан #051",
-      "author": "Борис Трушин",
+      "id": "kuts-improper-1-convergence",
+      "title": "Несобственные интегралы, часть 1. Сходимость и расходимость",
+      "author": "Сергей Куц («Математика без Ху%!ни»)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-improper1-2",
-      "description": "∫₁^∞ dx/x^p, сходимость и расхождение (10:45)."
+      "url": "https://www.youtube.com/watch?v=WVTqGnuDD3E",
+      "description": "Несобственные интегралы первого рода: определение через предел, исследование сходимости на примере интеграла 1/x^p (7:09)."
     },
     {
-      "id": "pymathru-improper1",
-      "title": "Несобственные интегралы первого вида",
-      "author": "pymathru",
+      "id": "eliseeva-18-improper-first-kind",
+      "title": "18. Несобственные интегралы 1 рода",
+      "author": "N Eliseeva",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=example-improper1-3",
-      "description": "Определение, примеры, задачи (8:30)."
+      "url": "https://www.youtube.com/watch?v=EYPdtoFKAYQ",
+      "description": "Несобственные интегралы с бесконечным верхним пределом: определение, вычисление, эталонные интегралы (15:42)."
     }
   ]
 }

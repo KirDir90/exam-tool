@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-derivative-definition",
-      "title": "19. Производная функции. Определение и геометрический смысл",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=aiFy42wVWTA",
-      "description": "Разбор определения производной, геометрического и механического смысла (11:05)."
-    },
-    {
-      "id": "trushin-analysis-derivative",
-      "title": "Производная функции. Определение и примеры | матан #025",
+      "id": "trushin-matan-030-derivative",
+      "title": "Определение производной. Производные основных функций | матан #030",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=YzFKUOOGtgU",
-      "description": "Определение производной, геометрический смысл, вычисление по определению (13:40)."
+      "url": "https://www.youtube.com/watch?v=19H7-BBwMoQ",
+      "description": "Определение производной как предела разностного отношения, производные основных элементарных функций (13:03)."
     },
     {
-      "id": "pymathru-derivative-geometric",
-      "title": "Геометрический смысл производной. Касательная к графику",
-      "author": "pymathru",
+      "id": "trushin-matan-033-tangent",
+      "title": "Касательная. Геометрический смысл производной и дифференциала | матан #033",
+      "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=uVq6eQGneVI",
-      "description": "Касательная к графику функции, производная как наклон касательной (6:20)."
+      "url": "https://www.youtube.com/watch?v=ym3qiLq42r0",
+      "description": "Геометрический смысл производной: касательная к графику, связь производной и дифференциала (17:27)."
+    },
+    {
+      "id": "trushin-botay-056-derivative-beginning",
+      "title": "Производная. Начало | Ботай со мной #056",
+      "author": "Борис Трушин",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=sSnyhOXFLqc",
+      "description": "Наглядное введение в производную: определение через предел, физический (механический) смысл производной как скорости (20:45)."
     }
   ]
 }

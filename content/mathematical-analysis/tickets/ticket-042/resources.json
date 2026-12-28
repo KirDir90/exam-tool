@@ -1,28 +1,28 @@
 {
   "resources": [
     {
-      "id": "filatova-analysis-function-research",
-      "title": "27. Исследование функции и построение графика",
-      "author": "Мария Филатова",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=VP9SuMwjnb8",
-      "description": "Полное исследование функции и построение графика (14:20)."
-    },
-    {
-      "id": "trushin-analysis-function-research",
-      "title": "Исследование функции. Построение графика | матан #033",
+      "id": "trushin-live-013-graph",
+      "title": "Как построить график функции | #ТрушинLive #013",
       "author": "Борис Трушин",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=bxWKR-FogBw",
-      "description": "План исследования функции, пример построения графика (15:45)."
+      "url": "https://www.youtube.com/watch?v=HHd5v-ne6Oc",
+      "description": "Полное исследование функции по схеме: область определения, асимптоты, монотонность, экстремумы, выпуклость — построение графика (3:03:31)."
     },
     {
-      "id": "aleksandrov-analysis-function-research",
-      "title": "Исследование функции. Часть 42",
-      "author": "Андрей Александров",
+      "id": "kuts-function-research",
+      "title": "Исследование функции, график. Первая, вторая производная, асимптоты",
+      "author": "Сергей Куц («Математика без Ху%!ни»)",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=JP4n_SykyWA",
-      "description": "Часть 42 цикла «Производная и её применение»: исследование функции (16:10)."
+      "url": "https://www.youtube.com/watch?v=jhYzEiAdRps",
+      "description": "Компактная схема полного исследования функции: производные, экстремумы, перегибы, асимптоты и итоговый график (14:35)."
+    },
+    {
+      "id": "trushina-1st-year-research",
+      "title": "Для 1 курса. Исследование функций и построение графиков",
+      "author": "Надежда Трушина",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=OTUcVyGMWTA",
+      "description": "Методический разбор полного исследования функции для первокурсников с примерами (1:33:38)."
     }
   ]
 }
