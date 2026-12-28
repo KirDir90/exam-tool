@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "senatorov-ai-basis-reper",
+      "title": "Базис на прямой/плоскости. Репер. Разложение вектора. Ориентация. Линейная алгебра для Data Science",
+      "author": "SenatorovAI | Computer Vision: Business & Medicine",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=fa9RbBGyaVc",
+      "description": "Лекция о базисе и репере: разложение вектора по базису, координаты, ориентация систем — соответствует разделам 1–4 и 6 билета."
+    },
+    {
+      "id": "akademgorodok-lecture16-basis",
+      "title": "Лекция 16. Понятие вектора и векторного пространства. Базис векторного пространства",
+      "author": "Mathematical Center in Akademgorodok",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=l0v-9rgtHuE",
+      "description": "Академическая лекция о векторных пространствах и базисе: определение, существование, единственность разложения — теоретическое обоснование разделов билета."
+    },
+    {
+      "id": "volkov-vector-in-basis",
+      "title": "Разложение вектора по базису | Линейная алгебра с нуля",
+      "author": "HighMath Valery Volkov",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=kQ55kkQ8XSw",
+      "description": "Короткий разбор практики: как разложить вектор по базису и найти координаты — дополнение к разделам 4–5 и примерам билета."
+    }
+  ]
+}

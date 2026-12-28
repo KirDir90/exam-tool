@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "teachin-dynnikov-affine-systems",
+      "title": "Дынников И. А. — Аналитическая геометрия — 3. Аффинные системы координат и скалярное произведение",
+      "author": "Иван Дынников (Teach-in)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=4mirN7BpchE",
+      "description": "Лекция мехмата об аффинных системах координат, реперах, координатах точек и векторов — соответствует разделам 1–3 билета."
+    },
+    {
+      "id": "fpmi-linal-coord-transform",
+      "title": "Линал I. Л6. Преобразование координат на плоскости: трансляция, поворот, общее",
+      "author": "Лекторий ФПМИ (Faculty of Physics)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=gm9peI_UYQM",
+      "description": "Лекция о преобразованиях координат: параллельный перенос, поворот осей и общий случай — прямой разбор разделов 4–7 билета."
+    },
+    {
+      "id": "glaznev-rotation-transform",
+      "title": "Преобразование системы координат (поворот)",
+      "author": "Виктор Глазнев",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=NVXfbE7vtOs",
+      "description": "Разбор формул поворота координатных осей с выводом и примерами — дополнение к разделу 6 билета."
+    }
+  ]
+}

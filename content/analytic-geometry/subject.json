@@ -1,5 +1,11 @@
 {
   "id": "analytic-geometry",
   "title": "Аналитическая геометрия",
-  "tickets": []
+  "tickets": [
+    "ticket-001",
+    "ticket-002",
+    "ticket-003",
+    "ticket-004",
+    "ticket-005"
+  ]
 }
