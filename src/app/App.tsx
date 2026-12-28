@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Outlet } from 'react-router-dom';
 import { Header } from '../components/Header';
+import { SnowCanvas } from '../components/SnowCanvas';
+import { Lanterns } from '../components/Lanterns';
 
 type Theme = 'light' | 'dark';
 
@@ -23,8 +25,11 @@ export function App() {
   return (
     <>
       <Header theme={theme} onToggleTheme={toggleTheme} />
+      <SnowCanvas />
+      <Lanterns />
+      <div className="snow-vignette" />
       <main><Outlet /></main>
-      <footer className="site-footer"><div className="container">Подготовка к экзаменам</div></footer>
+<footer className="site-footer"><div className="container">Подготовка к экзаменам</div></footer>
     </>
   );
 }
