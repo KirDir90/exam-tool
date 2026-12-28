@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "geometry-inverse-matrix-q001",
+      "type": "single-choice",
+      "question": "Матрица A⁻¹ называется обратной к квадратной матрице A, если…",
+      "options": [
+        "AA⁻¹ = A⁻¹A = E",
+        "AA⁻¹ = A⁻¹A = 0",
+        "AA⁻¹ = A²",
+        "A⁻¹ = Aᵀ"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Обратная матрица определяется условием AA⁻¹ = A⁻¹A = E, где E — единичная матрица. Важно, что произведение в обе стороны равно E."
+    },
+    {
+      "id": "geometry-inverse-matrix-q002",
+      "type": "single-choice",
+      "question": "Квадратная матрица A обратима тогда и только тогда, когда…",
+      "options": [
+        "det A ≠ 0",
+        "det A = 0",
+        "все элементы A положительны",
+        "A симметрична"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Критерий обратимости: det A ≠ 0. Если обратная существует, то det A · det A⁻¹ = det E = 1, значит det A ≠ 0; обратно, при det A ≠ 0 обратная строится по явной формуле."
+    },
+    {
+      "id": "geometry-inverse-matrix-q003",
+      "type": "single-choice",
+      "question": "Чему равно (AB)⁻¹?",
+      "options": [
+        "A⁻¹B⁻¹",
+        "B⁻¹A⁻¹",
+        "(BA)⁻¹",
+        "A⁻¹ + B⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(AB)⁻¹ = B⁻¹A⁻¹ — порядок сомножителей меняется на противоположный. Проверка: (AB)(B⁻¹A⁻¹) = A(BB⁻¹)A⁻¹ = E."
+    },
+    {
+      "id": "geometry-inverse-matrix-q004",
+      "type": "single-choice",
+      "question": "Чему равен det(A⁻¹)?",
+      "options": [
+        "det A",
+        "1/det A",
+        "−det A",
+        "(det A)²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Из AA⁻¹ = E по мультипликативности: det A · det(A⁻¹) = 1, поэтому det(A⁻¹) = 1/det A. Обратимая матрица обязана иметь ненулевой определитель."
+    },
+    {
+      "id": "geometry-inverse-matrix-q005",
+      "type": "single-choice",
+      "question": "Найдите обратную матрицу к A = (1 2; 3 4).",
+      "options": [
+        "1/(−2) · (4 −2; −3 1)",
+        "1/2 · (4 2; 3 1)",
+        "(4 −2; −3 1)",
+        "обратной не существует"
+      ],
+      "correctAnswer": 0,
+      "explanation": "det A = 1·4 − 2·3 = −2 ≠ 0. Для 2×2: переставляем диагональные элементы, меняем знаки побочных и делим на det: A⁻¹ = 1/(−2) · (4 −2; −3 1) = (−2 1; 1,5 −0,5)."
+    }
+  ]
+}

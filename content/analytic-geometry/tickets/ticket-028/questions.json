@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "geometry-det-product-q001",
+      "type": "single-choice",
+      "question": "Чему равно det(AB) для квадратных матриц A и B одного порядка?",
+      "options": [
+        "det A + det B",
+        "det A · det B",
+        "det A − det B",
+        "det(A + B)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Мультипликативность определителя: det(AB) = det A · det B. Определитель суммы матриц не равен сумме определителей — это другая операция."
+    },
+    {
+      "id": "geometry-det-product-q002",
+      "type": "single-choice",
+      "question": "Чему равно det(Aⁿ) для натурального n?",
+      "options": [
+        "(det A)ⁿ",
+        "n · det A",
+        "det A",
+        "n! · det A"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Последовательное применение мультипликативности: det(A²) = (det A)², det(A³) = (det A)³ и так далее — det(Aⁿ) = (det A)ⁿ."
+    },
+    {
+      "id": "geometry-det-product-q003",
+      "type": "single-choice",
+      "question": "Известно, что det A = 3 и det B = −2. Чему равно det(AB)?",
+      "options": [
+        "−6",
+        "6",
+        "1",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "det(AB) = det A · det B = 3 · (−2) = −6 — вычислять само произведение не нужно."
+    },
+    {
+      "id": "geometry-det-product-q004",
+      "type": "single-choice",
+      "question": "Как соотносятся det(AB) и det(BA) для квадратных матриц одного порядка?",
+      "options": [
+        "det(AB) = det(BA)",
+        "det(AB) = −det(BA)",
+        "det(AB) и det(BA) совпадают только для симметричных матриц",
+        "их сравнить нельзя"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Обе величины равны det A · det B, поэтому det(AB) = det(BA), хотя сами матрицы AB и BA, вообще говоря, различны (некоммутативность умножения, билет 21)."
+    },
+    {
+      "id": "geometry-det-product-q005",
+      "type": "single-choice",
+      "question": "Если det A = 0, то det(AB) для любой квадратной B того же порядка равен…",
+      "options": [
+        "нулю",
+        "det B",
+        "−det B",
+        "det A · det B, но это не ноль"
+      ],
+      "correctAnswer": 0,
+      "explanation": "det(AB) = det A · det B = 0 · det B = 0: вырожденность первого множителя «заражает» произведение независимо от второго множителя."
+    }
+  ]
+}
