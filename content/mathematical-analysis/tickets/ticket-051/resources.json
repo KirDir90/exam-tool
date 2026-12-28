@@ -2,7 +2,7 @@
   "resources": [
     {
       "id": "filatova-analysis-improper1",
-      "title": "Неправильные интегралы первого рода",
+      "title": "Несобственные интегралы первого рода",
       "author": "Мария Филатова",
       "type": "video",
       "url": "https://www.youtube.com/watch?v=example-improper1-1",
