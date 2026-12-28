@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "selfedu-c-structs",
+      "title": "#53. Структуры. Вложенные структуры | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=yRSBSmxw2l4",
+      "description": "Объявление структур, обращение к полям, инициализация и вложенные структуры (17:53)."
+    },
+    {
+      "id": "selfedu-c-struct-pointers",
+      "title": "#54. Указатели на структуры. Передача структур в функции | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=yWmFfpPz2A4",
+      "description": "Оператор стрелка, указатели на структуры, передача по значению и по адресу (21:53)."
+    },
+    {
+      "id": "fltp-c-structs-lecture",
+      "title": "Программирование на Си. Урок 34: Структуры в языке Си",
+      "author": "From LAMER to Programmer",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=2YeMTyLTc1o",
+      "description": "Подробный разбор структур: объявление, массивы структур, примеры (36:13)."
+    }
+  ]
+}

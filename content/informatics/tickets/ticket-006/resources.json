@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {
+      "id": "selfedu-c-strings",
+      "title": "#35. Строки. Способы объявления, escape-последовательности | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=whRGTUExD9E",
+      "description": "Строки в C, способы объявления, нулевой терминатор и escape-последовательности (14:25)."
+    },
+    {
+      "id": "selfedu-c-string-functions",
+      "title": "#37. Строковые функции strlen(), strcpy(), strcat() | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Nk3Jary7ji0",
+      "description": "Функции библиотеки string.h: strlen, strcpy, strcat и их безопасные варианты (16:03)."
+    },
+    {
+      "id": "selfedu-c-file-functions",
+      "title": "#57. Файловые функции: fopen(), fclose(), fgetc(), fputc() | Язык C для начинающих",
+      "author": "selfedu",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=eh0dpF_hCmI",
+      "description": "Открытие и закрытие файлов, режимы доступа, посимвольный обмен с файлом (12:50)."
+    }
+  ]
+}
